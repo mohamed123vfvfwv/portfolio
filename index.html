@@ -40,7 +40,8 @@ nav{display:flex;justify-content:space-between;align-items:center;height:62px;ga
 /* hero */
 .hero{min-height:100svh;padding:6.5rem 0 0;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
 .hg{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center}
-.hero h1{font-size:clamp(3rem,8.6vw,7.4rem)}
+.hero h1{font-size:clamp(2.6rem,5.6vw,5.6rem)}
+.hg>*{min-width:0}
 .hero h1 span{display:block}
 .cap{margin:1.6rem 0 1.8rem;max-width:40ch;font-size:1.2rem;min-height:5.2em}
 .cap b{color:var(--rc);font-family:var(--hd);font-size:1.5rem;display:block;line-height:1.1;margin-bottom:.3rem}
@@ -49,16 +50,18 @@ nav{display:flex;justify-content:space-between;align-items:center;height:62px;ga
 .btn:hover{background:var(--ice);color:var(--ink);border-color:var(--ice);transform:rotate(-2deg) scale(1.04)}
 .btn.f{background:var(--ice);color:var(--ink);border-color:var(--ice)}
 .cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
-.gantry{position:relative;width:min(100%,440px);aspect-ratio:1;justify-self:center}
+.gwrap{position:relative;width:min(100%,440px);justify-self:center}
+.gantry{position:relative;width:100%;aspect-ratio:1}
+.roles{position:absolute;inset:0;pointer-events:none}
 .ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 50s linear infinite}
 .ring circle{fill:none;stroke:var(--line);stroke-width:1}
 .ring .a{stroke:var(--rc);stroke-width:5;stroke-linecap:round;stroke-dasharray:110 300;}
 .ring .b{stroke:var(--co);stroke-width:4;stroke-linecap:round;stroke-dasharray:50 400}
 .gantry img{position:absolute;inset:13%;width:74%;height:74%;object-fit:cover;border-radius:50%}
-.role{position:absolute;border:0;border-radius:99px;padding:.5rem 1rem;font:600 .9rem var(--bd);cursor:pointer;background:var(--card);color:var(--tx);box-shadow:0 0 0 2px var(--line);transition:transform .25s,background .3s,box-shadow .3s}
+.role{pointer-events:auto;white-space:nowrap;position:absolute;border:0;border-radius:99px;padding:.5rem 1rem;font:600 clamp(.78rem,2.3vw,.9rem) var(--bd);cursor:pointer;background:var(--card);color:var(--tx);box-shadow:0 0 0 2px var(--line);transition:transform .25s,background .3s,box-shadow .3s}
 .role:hover{transform:scale(1.08)}
 .role[aria-pressed=true]{background:var(--rc);color:var(--ink);box-shadow:0 0 0 4px color-mix(in srgb,var(--rc) 30%,transparent);transform:scale(1.1)}
-.r1{top:-1%;left:50%;margin-left:-55px}.r2{bottom:6%;right:-4%}.r3{bottom:6%;left:-4%}
+.r1{top:-2%;left:50%;translate:-50% 0}.r2{bottom:-1%;right:0}.r3{bottom:-1%;left:0}
 @keyframes spin{to{transform:rotate(360deg)}}
 .mon{margin-top:2rem;height:140px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .mon svg{display:block;width:2400px;height:140px;animation:scrollx 3.6s linear infinite}
@@ -137,8 +140,9 @@ footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.9rem}
 @media(max-width:860px){
 .hg,.pj,.cols{grid-template-columns:1fr}.blobs{grid-template-columns:1fr 1fr}
 .burger{display:block}.menu{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:.5rem 1.25rem 1rem}.menu.open{display:flex}.menu a{display:block;padding:.8rem 0;font-size:1.1rem}
-.gantry{width:min(86%,340px);margin:1rem auto 2rem}.role{font-size:.8rem;padding:.4rem .8rem}.r1{margin-left:-45px}.r2{right:-8%}.r3{left:-8%}
-.cap{min-height:0}}
+.gwrap{width:min(88%,380px);margin:1.5rem auto 2.5rem}.cap{min-height:0}
+.hero h1{font-size:clamp(2.8rem,13vw,5rem)}}
+@media(max-width:560px){.roles{position:static;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.4rem;pointer-events:auto}.role{position:static;translate:none}.gwrap{margin-bottom:1.5rem}}
 @media(max-width:520px){.blobs{grid-template-columns:1fr}.blob{aspect-ratio:auto;min-height:220px}.chart{padding-left:56px}.job::before{left:-42px}.spine{width:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
@@ -160,13 +164,15 @@ footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.9rem}
 <div class="cta"><a class="btn f" href="#journey">Explore my work</a><a class="btn" href="#contact">Let's connect</a></div>
 <p class="hint">Tap a role around my photo.</p>
 </div>
-<div class="gantry" id="gantry">
-<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49"/><circle cx="50" cy="50" r="45"/><circle class="a" cx="50" cy="50" r="49" pathLength="300"/><circle class="b" cx="50" cy="50" r="45" pathLength="400" transform="rotate(150 50 50)"/></svg>
+<div class="gwrap"><div class="gantry" id="gantry">
+<svg class="ring" viewBox="-6 -6 112 112" aria-hidden="true"><circle cx="50" cy="50" r="49"/><circle cx="50" cy="50" r="45"/><circle class="a" cx="50" cy="50" r="49" pathLength="300"/><circle class="b" cx="50" cy="50" r="45" pathLength="400" transform="rotate(150 50 50)"/></svg>
 <img src="https://github.com/mohamed123vfvfwv/portfolio/raw/mohamed123vfvfwv-patch-1/kk.jpg" alt="Portrait of Mohamed Moussa Bedir" width="330" height="330" onerror="this.hidden=true">
+</div>
+<div class="roles" role="group" aria-label="My roles">
 <button class="role r1" type="button" data-r="in" aria-pressed="true">In-theatre</button>
 <button class="role r2" type="button" data-r="cu" aria-pressed="false">Customer engagement</button>
 <button class="role r3" type="button" data-r="ma" aria-pressed="false">Maintenance</button>
-</div>
+</div></div>
 </div>
 <div class="mon" aria-hidden="true"><svg viewBox="0 0 2400 140" id="wave"><path id="wp" d=""/></svg></div>
 </section>
@@ -276,7 +282,7 @@ const auto=setInterval(()=>{ri=(ri+1)%3;setRole(order[ri])},5000);
 $$(".role").forEach(b=>b.addEventListener("click",()=>clearInterval(auto)));
 if(rm)clearInterval(auto);
 // pointer parallax
-const g=$("#gantry");
+const g=$(".gwrap");
 if(!rm&&matchMedia("(pointer:fine)").matches){let px=0,py=0,q=false;addEventListener("pointermove",e=>{px=(e.clientX/innerWidth-.5)*14;py=(e.clientY/innerHeight-.5)*14;if(!q){q=true;requestAnimationFrame(()=>{g.style.transform=`translate(${px}px,${py}px)`;q=false})}},{passive:true})}
 // scroll-drawn spine
 const chart=$("#chart"),jobs=$$(".job"),sp=$("#sp"),sg=$("#sg"),svg=$("#spine");let len=1,ys=[];
