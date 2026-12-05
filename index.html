@@ -1,1535 +1,302 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohamed Moussa Bedir - Portfolio</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome for Icons -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <style>
-    /* Extracurricular Section Styling */
-.extracurricular-section {
-    padding: 20px;
-    background-color: #2a2a2a;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
-}
-
-.extracurricular-section h2.section-title {
-    color: #0073e6;
-    text-align: center;
-    margin-bottom: 25px;
-    font-size: 2.2rem; /* Matches other sections */
-}
-
-.activity-card {
-    background-color: #1e1e1e;
-    padding: 20px 25px;
-    margin-bottom: 20px;
-    border-radius: 10px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-}
-
-.activity-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
-}
-
-.activity-card h4 {
-    font-size: 1.8rem; /* Larger font for titles */
-    color: #f5f5f5;
-    margin-bottom: 8px;
-}
-
-.activity-card .date {
-    font-size: 1.1rem; /* Larger date font */
-    color: #0073e6;
-    margin-bottom: 12px;
-    display: block;
-}
-
-.activity-card ul {
-    list-style-type: square;
-    padding-left: 25px;
-}
-
-.activity-card ul li {
-    font-size: 1.2rem; /* Increased font for bullet points */
-    line-height: 1.8; /* Improved readability */
-    color: #d3d3d3;
-}
-    
-    
-    /* Skills Section */
-#skills {
-    background-color: #333;
-    padding: 40px 30px;
-    border-radius: 15px;
-    margin-top: 30px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
-}
-
-#skills:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-}
-
-#skills h2 {
-    font-size: 2.2rem;
-    font-weight: bold;
-    color: #00bcd4;
-    border-bottom: 2px solid #00bcd4;
-    padding-bottom: 8px;
-    margin-bottom: 30px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    transition: all 0.3s ease;
-}
-
-#skills h2:hover {
-    text-shadow: 0 0 8px #00bcd4;
-}
-
-/* Skills List */
-.skills-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-}
-
-.skills-list .badge {
-    font-size: 1.3rem;
-    background-color: #00bcd4;
-    color: white;
-    border-radius: 25px;
-    padding: 12px 20px;
-    transition: all 0.3s ease, transform 0.3s ease;
-    cursor: pointer;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-}
-
-.skills-list .badge:hover {
-    background-color: #0097a7;
-    transform: translateY(-5px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
-}
-
-.skills-list .badge:active {
-    background-color: #00838f;
-    transform: translateY(2px);
-}
-
-/* Fade-in effect for badges */
-@keyframes fadeInBadge {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.skills-list .badge {
-    animation: fadeInBadge 0.8s ease forwards;
-}
-
-.skills-list .badge:nth-child(1) {
-    animation-delay: 0.2s;
-}
-
-.skills-list .badge:nth-child(2) {
-    animation-delay: 0.4s;
-}
-
-.skills-list .badge:nth-child(3) {
-    animation-delay: 0.6s;
-}
-
-.skills-list .badge:nth-child(4) {
-    animation-delay: 0.8s;
-}
-
-.skills-list .badge:nth-child(5) {
-    animation-delay: 1s;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-    #skills h2 {
-        font-size: 1.8rem;
-    }
-
-    .skills-list .badge {
-        font-size: 1.1rem;
-        padding: 10px 18px;
-    }
-}
-
-    /* Projects Section */
-#projects {
-    background-color: #2a2a2a;
-    padding: 40px;
-    border-radius: 15px;
-    margin-top: 30px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
-}
-
-#projects:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-}
-
-#projects h2 {
-    font-size: 2.2rem;
-    font-weight: bold;
-    color: #00bcd4;
-    border-bottom: 2px solid #00bcd4;
-    padding-bottom: 8px;
-    margin-bottom: 20px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    transition: all 0.3s ease;
-}
-
-#projects h2:hover {
-    text-shadow: 0 0 8px #00bcd4;
-}
-
-#projects .card-custom {
-    background-color: #333;
-    border-radius: 10px;
-    padding: 25px;
-    margin-bottom: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    position: relative;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-#projects .card-custom:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-}
-
-#projects .card-custom h4 {
-    font-size: 1.7rem;
-    color: #00bcd4;
-    font-weight: 700;
-    margin-bottom: 10px;
-}
-
-#projects .card-custom p {
-    font-size: 1.3rem;
-    color: #f5f5f5;
-    font-weight: 500;
-    margin-bottom: 15px;
-}
-
-#projects .card-custom ul {
-    list-style-type: none;
-    font-size: 1.2rem;
-    color: #ccc;
-}
-
-#projects .card-custom ul li {
-    margin-bottom: 8px;
-    line-height: 1.6;
-}
-
-/* Add a subtle underline effect for each card */
-#projects .card-custom::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -10px;
-    width: 100%;
-    height: 2px;
-    background: #00bcd4;
-    border-radius: 5px;
-    opacity: 0;
-    transform: scaleX(0);
-    transition: all 0.3s ease;
-}
-
-#projects .card-custom:hover::after {
-    opacity: 1;
-    transform: scaleX(1);
-}
-
-/* Add a timeline effect */
-#projects .card-custom::before {
-    content: "";
-    position: absolute;
-    left: -20px;
-    top: 0;
-    height: 100%;
-    width: 10px;
-    background: #00bcd4;
-    border-radius: 5px;
-}
-
-/* Add a subtle fade-in effect for each card */
-@keyframes fadeInCard {
-    from {
-        opacity: 0;
-        transform: translateY(10px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-#projects .card-custom {
-    animation: fadeInCard 0.8s ease forwards;
-}
-
-#projects .card-custom:nth-child(1) {
-    animation-delay: 0.2s;
-}
-
-#projects .card-custom:nth-child(2) {
-    animation-delay: 0.4s;
-}
-
-/* Emoji Buttons */
-.emoji-btn {
-    background: none;
-    border: none;
-    color: inherit;
-    font-size: 1.5rem;
-    cursor: pointer;
-    text-decoration: none;
-    margin-left: 10px;
-    transition: transform 0.3s ease, color 0.3s ease;
-}
-
-.emoji-btn:hover {
-    transform: scale(1.3);
-    color: #00bcd4;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-    #projects h2 {
-        font-size: 1.8rem;
-    }
-
-    #projects .card-custom h4 {
-        font-size: 1.5rem;
-    }
-
-    #projects .card-custom ul {
-        font-size: 1.1rem;
-    }
-}
-
-    /* Experience Section */
-#experience {
-    background-color: #2a2a2a;
-    padding: 40px;
-    border-radius: 15px;
-    margin-top: 30px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
-}
-
-#experience:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-}
-
-#experience h2 {
-    font-size: 2.2rem;
-    font-weight: bold;
-    color: #00bcd4;
-    border-bottom: 2px solid #00bcd4;
-    padding-bottom: 8px;
-    margin-bottom: 20px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    transition: all 0.3s ease;
-}
-
-#experience h2:hover {
-    text-shadow: 0 0 8px #00bcd4;
-}
-
-#experience .card-custom {
-    background-color: #333;
-    border-radius: 10px;
-    padding: 25px;
-    margin-bottom: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    position: relative;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-#experience .card-custom:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-}
-
-#experience .card-custom h4 {
-    font-size: 1.7rem;
-    color: #00bcd4;
-    font-weight: 700;
-    margin-bottom: 10px;
-}
-
-#experience .card-custom p {
-    font-size: 1.3rem;
-    color: #f5f5f5;
-    font-weight: 500;
-    margin-bottom: 15px;
-}
-
-#experience .card-custom ul {
-    list-style-type: none;
-    font-size: 1.2rem;
-    color: #ccc;
-}
-
-#experience .card-custom ul li {
-    margin-bottom: 8px;
-    line-height: 1.6;
-}
-
-/* Add a timeline effect */
-#experience .card-custom::before {
-    content: "";
-    position: absolute;
-    left: -20px;
-    top: 0;
-    height: 100%;
-    width: 10px;
-    background: #00bcd4;
-    border-radius: 5px;
-}
-
-/* Add a subtle fade-in effect for each card */
-@keyframes fadeInCard {
-    from {
-        opacity: 0;
-        transform: translateY(10px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-#experience .card-custom {
-    animation: fadeInCard 0.8s ease forwards;
-}
-
-#experience .card-custom:nth-child(1) {
-    animation-delay: 0.2s;
-}
-
-#experience .card-custom:nth-child(2) {
-    animation-delay: 0.4s;
-}
-
-#experience .card-custom:nth-child(3) {
-    animation-delay: 0.6s;
-}
-
-#experience .card-custom:nth-child(4) {
-    animation-delay: 0.8s;
-}
-
-/* Emoji Buttons */
-.emoji-btn {
-    background: none;
-    border: none;
-    color: inherit;
-    font-size: 1.5rem;
-    cursor: pointer;
-    text-decoration: none;
-    margin-left: 10px;
-    transition: transform 0.3s ease, color 0.3s ease;
-}
-
-.emoji-btn:hover {
-    transform: scale(1.3);
-    color: #00bcd4;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-    #experience h2 {
-        font-size: 1.8rem;
-    }
-
-    #experience .card-custom h4 {
-        font-size: 1.5rem;
-    }
-
-    #experience .card-custom ul {
-        font-size: 1.1rem;
-    }
-}
-
-  /* Education Section */
-#education {
-    background-color: #2a2a2a; /* Dark background to match the theme */
-    padding: 40px;
-    border-radius: 15px;
-    margin-top: 30px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
-}
-
-#education:hover {
-    transform: translateY(-10px); /* Hover effect to lift the section */
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-}
-
-#education h2 {
-    font-size: 2.2rem;
-    font-weight: bold;
-    color: #00bcd4; /* Light blue */
-    border-bottom: 2px solid #00bcd4;
-    padding-bottom: 8px;
-    margin-bottom: 20px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    transition: all 0.3s ease;
-}
-
-#education h2:hover {
-    text-shadow: 0 0 8px #00bcd4; /* Glowing text effect on hover */
-}
-
-#education p {
-    font-size: 1.3rem;
-    color: #f5f5f5;
-    font-weight: 500;
-    margin-bottom: 15px;
-    line-height: 1.8;
-    transition: color 0.3s ease;
-}
-
-/* Highlighting keywords for more emphasis */
-#education p strong {
-    color: #00bcd4;
-    font-weight: bold;
-}
-
-#education p:hover {
-    color: #00bcd4; /* Text color change on hover */
-}
-
-/* Add emoji styles for department and grade */
-#education p span {
-    font-size: 1.6rem; /* Adjust size as per your preference */
-    margin-left: 5px;
-    vertical-align: middle;
-}
-
-/* For the "Department" emoji (microscope) */
-#education p span:nth-child(2) {
-    color: #00bcd4; /* Light blue for department */
-}
-
-/* For the "Grade" emoji (medal) */
-#education p span:nth-child(3) {
-    color: #ffeb3b; /* Yellow for grade */
-}
-
-/* Animations for sections */
-@keyframes slideIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-#education {
-    animation: slideIn 1s ease-in-out;
-}
-
-
-    /* Residency and Nationality Section */
-#nationality {
-    background-color: #333;
-    padding: 40px;
-    border-radius: 10px;
-    margin-top: 30px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-}
-
-#nationality h2 {
-    font-size: 2.2rem;
-    font-weight: bold;
-    color: #00bcd4; /* Light Blue */
-    border-bottom: 2px solid #00bcd4;
-    padding-bottom: 8px;
-    margin-bottom: 30px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    transition: all 0.3s ease;
-}
-
-#nationality h2:hover {
-    text-shadow: 0 0 8px #00bcd4;
-}
-
-#nationality p {
-    font-size: 1.3rem;
-    color: #f5f5f5;
-    line-height: 1.8;
-    font-weight: 500;
-    text-align: center;
-    transition: all 0.3s ease;
-}
-
-#nationality p:hover {
-    color: #00bcd4;
-}
-
-#nationality p span {
-    font-weight: bold;
-    color: #f5f5f5;
-}
-
-#nationality p.emoji {
-    font-size: 1.8rem;
-    display: block;
-    margin-top: 10px;
-    color: #00bcd4;
-    transition: transform 0.3s ease;
-}
-
-#nationality p.emoji:hover {
-    transform: scale(1.2);
-}
-
-/* Extracurricular Activities Section */
-#extracurricular {
-    background-color: #2a2a2a;
-    padding: 40px 30px;
-    border-radius: 15px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-    margin-top: 30px;
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
-}
-
-#extracurricular:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-}
-
-#extracurricular h2 {
-    font-size: 2.2rem;
-    font-weight: bold;
-    color: #00bcd4;
-    border-bottom: 2px solid #0073e6;
-    padding-bottom: 8px;
-    margin-bottom: 30px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    transition: all 0.3s ease;
-}
-
-#extracurricular h2:hover {
-    text-shadow: 0 0 8px #0073e6;
-}
-
-/* List Styling */
-#extracurricular ul {
-    list-style: none;
-    padding-left: 20px;
-}
-
-#extracurricular ul li {
-    margin-bottom: 15px;
-    font-size: 1.1rem;
-    color: #f5f5f5;
-    transition: transform 0.3s ease, color 0.3s ease;
-}
-
-#extracurricular ul li:hover {
-    transform: translateX(5px);
-    color: #0073e6;
-}
-
-/* Nested List Styling */
-#extracurricular ul ul {
-    margin-top: 10px;
-    padding-left: 20px;
-    list-style-type: circle;
-}
-
-#extracurricular ul ul li {
-    font-size: 1rem;
-    color: #b0bec5;
-}
-
-#extracurricular ul ul li:hover {
-    color: #0073e6;
-}
-
-/* Fade-in effect for list items */
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-#extracurricular ul li {
-    animation: fadeIn 0.8s ease forwards;
-}
-
-/* Staggered animation for list items */
-#extracurricular ul li:nth-child(1) {
-    animation-delay: 0.2s;
-}
-
-#extracurricular ul li:nth-child(2) {
-    animation-delay: 0.4s;
-}
-
-#extracurricular ul li:nth-child(3) {
-    animation-delay: 0.6s;
-}
-
-    
-/* Slider Card Design for Certification Cards */
-.slider-card {
-    background-color: #2a2a2a; /* Dark background */
-    border-radius: 15px; /* Rounded corners */
-    padding: 20px;
-    text-align: center;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* Subtle shadow for depth */
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    max-width: 300px; /* Uniform card size */
-    margin: 15px; /* Spacing between cards */
-    border: 2px solid #4e73df; /* Matching border color */
-    color: #f5f5f5; /* Light text for contrast */
-}
-
-/* Hover Effect for Cards */
-.slider-card:hover {
-    transform: translateY(-10px); /* Lift effect */
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); /* Stronger shadow on hover */
-}
-
-/* Icon Styling in Cards */
-.slider-card i {
-    font-size: 2rem; /* Larger icon size */
-    color: #4e73df; /* Matching theme color */
-    margin-bottom: 15px; /* Spacing below icon */
-}
-
-/* Title Text in Cards */
-.slider-card h4 {
-    font-size: 1.4rem;
-    font-weight: bold;
-    margin-bottom: 10px;
-    color: #00bcd4; /* Light blue text */
-}
-
-/* Issuer Text Styling */
-.slider-card .certification-issued-by {
-    font-size: 1rem;
-    color: #ffffff;
-    margin-top: 10px;
-    display: block;
-}
-
-/* Slider Layout */
-.slider {
-    display: flex;
-    flex-wrap: wrap; /* Cards wrap on smaller screens */
-    justify-content: center; /* Center cards */
-    gap: 20px; /* Space between cards */
-    padding: 20px;
-}
-
-/* Responsive Adjustments */
-@media screen and (max-width: 768px) {
-    .slider-card {
-        max-width: 100%; /* Full width on smaller screens */
-        margin: 10px;
-    }
-}
-
-
-/* Responsive Layout Adjustments */
-
-/* Large Screens (Desktops) */
-@media screen and (min-width: 1024px) {
-    .slider-item {
-        width: auto; /* Allow cards to scale dynamically */
-    }
-    .slider {
-        justify-content: center; /* Center-align cards */
-    }
-    .slider-card h4 {
-        font-size: 1.2rem; /* Larger title text */
-    }
-    .certification-issued-by {
-        font-size: 1rem; /* Larger issuer text */
-    }
-}
-
-/* Medium Screens (Tablets and Laptops) */
-@media screen and (max-width: 1024px) and (min-width: 768px) {
-    .slider {
-        justify-content: center; /* Center-align cards */
-        gap: 15px; /* Adjust spacing */
-    }
-    .slider-item {
-        width: 220px; /* Moderate size for medium screens */
-    }
-    .slider-card h4 {
-        font-size: 1.1rem; /* Adjust text size */
-    }
-    .certification-issued-by {
-        font-size: 0.9rem; /* Adjust text size */
-    }
-}
-
-/* Small Screens (Phones) */
-@media screen and (max-width: 768px) {
-    .slider {
-        gap: 15px; /* Reduce spacing between cards */
-    }
-    .slider-item {
-        width: 180px; /* Smaller size for mobile */
-    }
-    .slider-card h4 {
-        font-size: 1rem; /* Adjust title size for mobile */
-    }
-    .certification-issued-by {
-        font-size: 0.85rem; /* Adjust text size */
-    }
-    .slider-card {
-        padding: 15px; /* Reduce padding on smaller screens */
-    }
-}
-
-/* Very Small Screens */
-@media screen and (max-width: 480px) {
-    .slider {
-        gap: 10px; /* Tighter layout */
-    }
-    .slider-item {
-        width: 160px; /* Compact cards for very small devices */
-    }
-    .slider-card h4 {
-        font-size: 0.9rem; /* Smaller title size */
-    }
-    .certification-issued-by {
-        font-size: 0.75rem; /* Smaller issuer text */
-    }
-    .slider-card {
-        padding: 10px; /* Compact padding */
-    }
-}
-    
-    .skills-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px; /* Adds space between the items */
-    justify-content: center;
-}
-
-.skill-item {
-    text-align: center;
-    padding: 10px;
-    margin: 15px; /* Adds margin to create space around each skill item */
-    transition: transform 0.3s ease;
-}
-
-.skill-item i {
-    margin-bottom: 10px; /* Adds space between the icon and the text */
-}
-
-.skill-item p {
-    font-size: 16px;
-    font-weight: 600;
-    color: #fff; /* White text color */
-    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7), 0 0 20px rgba(255, 255, 255, 0.5); /* Adds a glowing effect */
-
-}
-
-        /* General Reset */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Arial', sans-serif;
-            background-color: #1e1e1e;
-            color: #f5f5f5;
-            position: relative;
-            scroll-behavior: smooth; /* Smooth scrolling */
-        }
-
-        /* Header Section */
-        header {
-            background: linear-gradient(135deg, #333, #0073e6);
-            color: white;
-            text-align: center;
-            padding: 80px 0;
-            position: relative;
-            overflow: hidden;
-        }
-
-        header:hover {
-            background: linear-gradient(135deg, #0073e6, #333);
-        }
-
-        header::after {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 200%;
-            height: 100%;
-            background: linear-gradient(90deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
-            animation: gradient-slide 6s infinite;
-        }
-        /* SVG Styling */
-.background-svg {
-    position: absolute;
-    animation: svg-float 6s ease-in-out infinite;
-    opacity: 0.8;
-    transition: transform 0.3s ease;
-}
-
-.background-svg:hover {
-    transform: scale(1.2);
-    opacity: 1;
-}
-
-/* SVG Positions */
-.background-svg:nth-child(1) {
-    top: 10%;
-    left: 15%;
-    animation-delay: 0s;
-}
-
-.background-svg:nth-child(2) {
-    top: 40%;
-    left: 60%;
-    animation-delay: 1s;
-}
-
-.background-svg:nth-child(3) {
-    top: 70%;
-    left: 30%;
-    animation-delay: 2s;
-}
-
-/* Floating Animation */
-@keyframes svg-float {
-    0%, 100% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-10px);
-    }
-}
-
-        /* 3D Background Styling */
-#background-3d {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1; /* Place it behind all content */
-    background: linear-gradient(135deg, #1e1e1e, #333); /* Base gradient */
-    overflow: hidden;
-}
-
-/* Simulated 3D objects */
-@keyframes float {
-    0%, 100% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-20px);
-    }
-}
-
-.background-object {
-    position: absolute;
-    width: 200px;
-    height: 200px;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 50%;
-    animation: float 4s ease-in-out infinite;
-    mix-blend-mode: overlay;
-    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
-}
-
-/* Positioning multiple 3D objects */
-.background-object:nth-child(1) {
-    top: 10%;
-    left: 20%;
-    animation-delay: 0s;
-}
-
-.background-object:nth-child(2) {
-    top: 30%;
-    left: 50%;
-    animation-delay: 1s;
-}
-
-.background-object:nth-child(3) {
-    top: 70%;
-    left: 80%;
-    animation-delay: 2s;
-}
-
-.background-object:nth-child(4) {
-    top: 50%;
-    left: 20%;
-    animation-delay: 3s;
-}
-
-.background-object:nth-child(5) {
-    top: 80%;
-    left: 40%;
-    animation-delay: 4s;
-}
-
-        @keyframes gradient-slide {
-            from {
-                left: -100%;
-            }
-            to {
-                left: 100%;
-            }
-        }
-
-        /* Profile Image Style */
-        .profile-image {
-            width: 270px;
-            height: 270px;
-            border-radius: 50%;
-            object-fit: cover;
-            margin-bottom: 20px;
-        }
-
-        header h1 {
-            font-size: 3.5rem;
-            font-weight: bold;
-            margin-bottom: 10px;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-        }
-
-        header p {
-            font-size: 1.3rem;
-            letter-spacing: 2px;
-        }
-
-        header .btn-custom {
-            margin-top: 20px;
-            padding: 15px 40px;
-            font-size: 1.1rem;
-            font-weight: bold;
-            border-radius: 25px;
-            border: none;
-            transition: all 0.3s ease;
-            background-color: #f5f5f5;
-            color: #333;
-        }
-
-        header .btn-custom:hover {
-            background-color: #333;
-            color: #f5f5f5;
-        }
-
-        /* Section Titles */
-        .section-title {
-            font-size: 2.2rem;
-            font-weight: bold;
-            color: #00bcd4;
-            border-bottom: 2px solid #0073e6;
-            display: inline-block;
-            padding-bottom: 8px;
-            margin-bottom: 30px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            transition: all 0.3s ease;
-        }
-
-        .section-title:hover {
-            text-shadow: 0 0 8px #0073e6;
-        }
-
-        /* Fade-in effect for sections */
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        section {
-            animation: fadeIn 0.8s ease forwards;
-        }
-
-        /* Emoji Buttons */
-        .emoji-btn {
-            background: none;
-            border: none;
-            color: inherit;
-            font-size: 1.5rem;
-            cursor: pointer;
-            text-decoration: none;
-            margin-left: 10px;
-            transition: transform 0.3s ease, color 0.3s ease;
-        }
-
-        .emoji-btn:hover {
-            transform: scale(1.3);
-            color: #0073e6;
-        }
-
-        /* Skills Section */
-        .skills-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .skills-list.badge {
-            font-size: 1.3rem;
-            background-color: #0073e6;
-            color: white;
-            border-radius: 25px;
-            padding: 10px 20px;
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-
-        .skills-list .badge:hover {
-            background-color: #0056b3;
-            transform: translateY(-5px);
-        }
-
-        /* Scroll-to-Top Button */
-        .scroll-to-top {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background-color: #0073e6;
-            color: white;
-            font-size: 1.5rem;
-            border: none;
-            border-radius: 50%;
-            width: 50px;
-            height: 50px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-            cursor: pointer;
-            display: none; /* Hidden initially */
-        }
-
-        .scroll-to-top:hover {
-            background-color: #0056b3;
-        }
-
-        /* Card Customization */
-        .card-custom {
-            background-color: #2a2a2a;
-            border-radius: 10px;
-            padding: 20px;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .card-custom:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            header h1 {
-                font-size: 2.5rem;
-            }
-
-            header p {
-                font-size: 1.1rem;
-            }
-
-            .section-title {
-                font-size: 1.8rem;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Moussa Bedir | Biomedical Engineer</title>
+<meta name="description" content="Biomedical engineer in the UAE: 120+ procedures supported, devices installed, clinicians trained. Portfolio of Mohamed Moussa Bedir.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Moussa Bedir | Biomedical Engineer">
+<meta property="og:description" content="Medical technology, made human.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%237fe0c8'/%3E%3Cpath d='M8 34h12l6-16 10 28 7-12h13' fill='none' stroke='%230a1316' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a1316;--ice:#7fe0c8;--co:#ff7a59;--sun:#ffd166;--lil:#b9a7ff;--rc:var(--ice);
+--bg:#0a1316;--card:#12242a;--tx:#f1efe8;--mu:#9fb4b4;--line:#284149;--ac:#7fe0c8;
+--hd:"Bricolage Grotesque",Impact,system-ui,sans-serif;--bd:"Instrument Sans",system-ui,sans-serif}
+[data-theme=light]{--bg:#f1eee6;--card:#fffdf8;--tx:#10201f;--mu:#52625d;--line:#d3cebf;--ac:#0b7a66}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font:400 1.05rem/1.6 var(--bd);overflow-x:hidden;transition:background .4s,color .4s}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(4rem,9vw,7.5rem) 0}
+h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:.98;letter-spacing:-.03em}
+h2{font-size:clamp(2.5rem,7vw,5.5rem);margin-bottom:2.5rem}
+.out{color:transparent;-webkit-text-stroke:2px var(--tx)}
+.skip{position:absolute;left:-999px;background:var(--sun);color:#000;padding:.5rem 1rem;z-index:99}.skip:focus{left:8px}
+header{position:fixed;inset:0 0 auto;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px)}
+nav{display:flex;justify-content:space-between;align-items:center;height:62px;gap:1rem}
+.logo{font:800 1.1rem var(--hd);text-decoration:none}
+.menu{display:flex;gap:1.4rem;list-style:none;padding:0;margin-left:auto}
+.menu a{text-decoration:none;color:var(--mu);font-size:.93rem}.menu a:hover{color:var(--ac)}
+.pill{background:none;border:1.5px solid var(--line);color:var(--tx);border-radius:99px;padding:.4rem .9rem;font:inherit;font-size:.9rem;cursor:pointer}
+.pill:hover{border-color:var(--ac)}
+.burger{display:none}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--rc);transform:scaleX(0);transform-origin:left}
+/* hero */
+.hero{min-height:100svh;padding:6.5rem 0 0;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.hg{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(3rem,8.6vw,7.4rem)}
+.hero h1 span{display:block}
+.cap{margin:1.6rem 0 1.8rem;max-width:40ch;font-size:1.2rem;min-height:5.2em}
+.cap b{color:var(--rc);font-family:var(--hd);font-size:1.5rem;display:block;line-height:1.1;margin-bottom:.3rem}
+.hint{color:var(--mu);font-size:.9rem}
+.btn{display:inline-block;padding:.9rem 1.5rem;border-radius:99px;border:2px solid var(--ac);text-decoration:none;font-weight:600;background:none;color:var(--tx);cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{background:var(--ice);color:var(--ink);border-color:var(--ice);transform:rotate(-2deg) scale(1.04)}
+.btn.f{background:var(--ice);color:var(--ink);border-color:var(--ice)}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.gantry{position:relative;width:min(100%,440px);aspect-ratio:1;justify-self:center;transition:transform .2s}
+.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 50s linear infinite}
+.ring circle{fill:none;stroke:var(--line);stroke-width:1}
+.ring .a{stroke:var(--rc);stroke-width:5;stroke-linecap:round;stroke-dasharray:110 300;transition:stroke .5s}
+.ring .b{stroke:var(--co);stroke-width:4;stroke-linecap:round;stroke-dasharray:50 400}
+.gantry img{position:absolute;inset:13%;width:74%;height:74%;object-fit:cover;border-radius:50%}
+.role{position:absolute;border:0;border-radius:99px;padding:.5rem 1rem;font:600 .9rem var(--bd);cursor:pointer;background:var(--card);color:var(--tx);box-shadow:0 0 0 2px var(--line);transition:transform .25s,background .3s,box-shadow .3s}
+.role:hover{transform:scale(1.08)}
+.role[aria-pressed=true]{background:var(--rc);color:var(--ink);box-shadow:0 0 0 4px color-mix(in srgb,var(--rc) 30%,transparent);transform:scale(1.1)}
+.r1{top:-1%;left:50%;margin-left:-55px}.r2{bottom:6%;right:-4%}.r3{bottom:6%;left:-4%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mon{margin-top:2rem;height:140px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mon svg{display:block;width:2400px;height:140px;animation:scrollx 3.6s linear infinite}
+.mon path{fill:none;stroke:var(--rc);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;transition:stroke .5s}
+@keyframes scrollx{to{transform:translateX(-300px)}}
+/* numbers */
+.nums{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center}
+.num{width:clamp(210px,28vw,310px);aspect-ratio:1;display:grid;place-content:center;text-align:center;color:var(--ink);padding:1.5rem;animation:morph 9s ease-in-out infinite;transition:transform .3s}
+.num:hover{transform:scale(1.07)}
+.num b{font:800 clamp(3.5rem,8vw,6rem) var(--hd);line-height:1}
+.num span{font-weight:600;max-width:16ch;margin:auto}
+.num:nth-child(1){background:var(--ice)}.num:nth-child(2){background:var(--co);animation-delay:-3s}.num:nth-child(3){background:var(--sun);animation-delay:-6s}
+@keyframes morph{0%,100%{border-radius:60% 40% 55% 45%/50% 60% 40% 50%}50%{border-radius:40% 60% 45% 55%/60% 40% 60% 40%}}
+/* chart */
+.alt{background:var(--card)}
+.chart{position:relative;padding-left:76px}
+.spine{position:absolute;left:0;top:0;width:60px}
+.spine path{fill:none;stroke:var(--ac);stroke-width:2.5;stroke-linejoin:round}
+.spine .g{stroke:var(--line);stroke-dasharray:none}
+.job{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:30px 8px 30px 8px;padding:1.6rem 1.8rem;margin-bottom:1.4rem;transition:border-color .3s,transform .3s}
+.job:hover{border-color:var(--ac);transform:translateX(6px)}
+.job::before{content:"";position:absolute;left:-52px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--line);transition:all .4s}
+.job.on::before{background:var(--co);border-color:var(--co);box-shadow:0 0 0 6px color-mix(in srgb,var(--co) 25%,transparent)}
+.job h3{font-size:clamp(1.4rem,3vw,2.1rem);margin-bottom:.2rem}
+.job .m{color:var(--ac);font-weight:600;font-size:.95rem;margin-bottom:.6rem}
+.job p{color:var(--mu);max-width:62ch}
+.job.top{background:var(--ice);color:var(--ink);border-color:var(--ice)}
+.job.top .m,.job.top p{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem;list-style:none;padding:0}
+.tags li{border:1px solid currentColor;border-radius:99px;padding:.15rem .75rem;font-size:.82rem}
+/* blobs */
+.blobs{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.blob{aspect-ratio:1/1.05;padding:2rem 1.6rem;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;animation:morph 9s ease-in-out infinite;transition:transform .3s}
+.blob:hover{transform:scale(1.04)}
+.blob:nth-child(1){background:var(--ice)}.blob:nth-child(2){background:var(--sun);animation-delay:-2s}.blob:nth-child(3){background:var(--co);animation-delay:-4s}.blob:nth-child(4){background:var(--lil);animation-delay:-6s}
+.blob h3{font-size:1.9rem}.blob ul{list-style:none;padding:0;font-weight:600;font-size:.95rem}
+/* projects */
+.pj{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.pc{background:var(--bg);border-radius:8px 60px 8px 60px;padding:2rem;border:1px solid var(--line)}
+.pc:nth-child(2){border-radius:60px 8px 60px 8px}
+.pc h3{font-size:2rem;margin:1rem 0 .4rem}.pc p{color:var(--mu)}
+.pc .rl{color:var(--ac);font-weight:600;margin-top:.8rem}
+.art{height:120px;display:flex;align-items:flex-end;gap:10px}
+.art i{flex:1;background:var(--ice);border-radius:99px 99px 6px 6px;height:var(--h);transform-origin:bottom;animation:bar 3s ease-in-out infinite alternate}
+.art i:nth-child(even){background:var(--co)}
+@keyframes bar{from{transform:scaleY(.45)}}
+.walk{width:120px;height:120px}.walk *{fill:none;stroke:var(--ac);stroke-width:5;stroke-linecap:round}
+.walk .s{stroke:var(--co);transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+@keyframes ping{from{opacity:1}to{opacity:0;transform:scale(1.7)}}
+/* mindset */
+.big div{font:800 clamp(3rem,10vw,8.5rem)/1 var(--hd);color:transparent;-webkit-text-stroke:2px var(--tx);width:fit-content;transition:color .3s,-webkit-text-stroke-color .3s,transform .3s}
+.big div:hover,.big div:focus{color:var(--c);-webkit-text-stroke-color:var(--c);transform:translateX(1.5rem)}
+.big small{display:block;font:400 1rem var(--bd);-webkit-text-stroke:0;color:var(--mu);max-width:42ch;margin:.2rem 0 1rem}
+/* learn */
+.deg{background:var(--sun);color:var(--ink);border-radius:60px 8px 60px 8px;padding:2rem;margin-bottom:2rem}
+.deg b{font:800 clamp(1.8rem,4vw,3rem)/1 var(--hd);display:block;margin-bottom:.3rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.cols h3{font-size:1.5rem;margin-bottom:1rem}
+.cloud{display:flex;flex-wrap:wrap;gap:.6rem}
+.cloud span{padding:.5rem 1.1rem;border-radius:99px;background:var(--bg);border:1px solid var(--line);transition:all .2s}
+.cloud span:hover{background:var(--ice);color:var(--ink);transform:translateY(-3px)}
+/* contact */
+.ct{text-align:center}.ct h2{margin-inline:auto;max-width:14ch}
+.icons{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(1rem,3vw,2rem);margin:1rem 0 2.5rem}
+.ib{width:clamp(120px,22vw,170px);aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;text-decoration:none;color:var(--ink);font-weight:600;transition:transform .25s,border-radius .4s}
+.ib[hidden]{display:none}
+.ib svg{width:42px;height:42px}
+.ib.e{background:var(--ice)}.ib.p{background:var(--co)}.ib.l{background:var(--sun)}
+.ib:hover,.ib:focus-visible{transform:scale(1.1) rotate(-5deg);border-radius:42% 58% 55% 45%/50% 45% 55% 50%}
+footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.9rem}
+.totop{position:fixed;right:1rem;bottom:1rem;width:48px;height:48px;border-radius:50%;border:0;background:var(--ice);color:var(--ink);font-size:1.3rem;cursor:pointer;display:none;z-index:40}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+.hg,.pj,.cols{grid-template-columns:1fr}.blobs{grid-template-columns:1fr 1fr}
+.burger{display:block}.menu{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:.5rem 1.25rem 1rem}.menu.open{display:flex}.menu a{display:block;padding:.8rem 0;font-size:1.1rem}
+.gantry{width:min(86%,340px);margin:1rem auto 2rem}.role{font-size:.8rem;padding:.4rem .8rem}.r1{margin-left:-45px}.r2{right:-8%}.r3{left:-8%}
+.cap{min-height:0}}
+@media(max-width:520px){.blobs{grid-template-columns:1fr}.blob{aspect-ratio:auto;min-height:220px}.chart{padding-left:56px}.job::before{left:-42px}.spine{width:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-<div id="background-3d"></div>
-<div class="background-object"></div>
-<div class="background-object"></div>
-<div class="background-object"></div>
-<div class="background-object"></div>
-<div class="background-object"></div>
-<!-- SVG: Microscope -->
-<svg class="background-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="150" height="150">
-  <path d="M40 24l-8-8L28 20l8 8zm16 36h-8v-4h8zm-32 0h8v4h-8zm14-6H26v-8h4v6h8v-6h4zm22 8h-8v-6H24v6h-8v-6H6V36h4v-6h8v-2h-8V20h8V10h4V6h4v4h8V6h4v4h8V6h4v4h8v6h8v4h-8v8h8v6h4v16z" fill="#0073e6" />
-</svg>
-
-<!-- SVG: Heartbeat Monitor -->
-<svg class="background-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="150" height="150">
-  <path d="M6 32h8l4-8 8 16 8-12 4 8h8" fill="none" stroke="#0073e6" stroke-width="2" stroke-linejoin="round" />
-  <rect x="2" y="2" width="60" height="60" fill="none" stroke="#0073e6" stroke-width="2" />
-</svg>
-
-<!-- SVG: CT Scanner -->
-<svg class="background-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="150" height="150">
-  <circle cx="32" cy="32" r="16" fill="none" stroke="#0073e6" stroke-width="2" />
-  <circle cx="32" cy="32" r="8" fill="none" stroke="#0073e6" stroke-width="2" />
-  <path d="M16 32a16 16 0 0 0 32 0" fill="none" stroke="#0073e6" stroke-width="2" />
-</svg>
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="#">Mohamed Moussa Bedir</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#extracurricular">Extracurricular Activities</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#nationality">Residency & Nationality</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Header Section -->
-    <header>
-        <!-- Profile Image -->
-        <img src="https://github.com/mohamed123vfvfwv/portfolio/raw/mohamed123vfvfwv-patch-1/kk.jpg" alt="Mohamed Moussa Bedir" class="profile-image">
-        <h1 class="fade-in">Mohamed Moussa Bedir</h1>
-        <p class="fade-in">Biomedical Engineer | Field Service Engineer | Healthcare Passionate</p>
-        <div class="fade-in">
-            <a href="mailto:mohamedmoussa11710@gmail.com" class="btn btn-light btn-custom">📧 Contact Me via Email</a>
-            <a href="http://www.linkedin.com/in/mohamed-moussa-bedir" target="_blank" class="btn btn-light btn-custom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
-  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
-</svg></a>
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="container mt-5">
-        <!-- Education Section -->
-<section id="education">
-    <h2 class="section-title fade-in">🎓 Education</h2>
-    <p><strong> Bachelor of Engineering</strong>, MUST University, Egypt (2019–2024)<span>📚</span></p>
-    <p><strong>Department:</strong> Biomedical Engineering<span>🔬</span> </p> 
-    <p><strong> Grade: B</strong> (Very Good)<span>🎖️</span> </p> </section>
-        <!-- Experience Section -->
-        <section id="experience" class="mt-5">
-            <h2 class="section-title fade-in">
-                <a class="emoji-btn" href="https://www.linkedin.com/in/mohamed-moussa-bedir/details/experience/" target="_blank">💼</a>
-                Experience
-            </h2>
-            <div class="card-custom">
-                <h4>  Biomedical Sales Representative</h4>
-                <p> Gulf Cryo (Jan 2025 – Present)</p>
-                <ul>
-                    <li>Develop and maintain relationships with existing and potential customers.</li>
-                    <li>Identify new sales opportunities and expand market reach.</li>
-                    <li>Achieve sales targets and contribute to business growth.</li>
-                </ul>
-            </div>
-            <div class="card-custom">
-                <h4> Service Engineer Intern</h4>
-                <p>Siemens Healthineers (Jan 2024 – Feb 2024)</p>
-                <ul>
-                    <li>Maintained and calibrated Siemens radiology devices, including MRI and CT scanners.</li>
-                    <li>Troubleshot technical issues to minimize downtime.</li>
-                    <li>Collaborated on process improvements to enhance equipment reliability.</li>
-                </ul>
-            </div>
-            <div class="card-custom">
-                <h4>Clinical Engineer Intern</h4>
-                <p>EHS (Sep 2023)</p>
-                <ul>
-                    <li>Ensured equipment reliability and safety in patient care.</li>
-                    <li>Coordinated workflows between engineers and healthcare professionals.</li>
-                </ul>
-            </div>
-            <div class="card-custom">
-                <h4> Biomedical Technician Intern</h4>
-                <p>MAVEC Company (Jul 2022)</p>
-                <ul>
-                    <li>Diagnosed technical issues and implemented solutions for medical devices.</li>
-                    <li>Assisted in repairing and replacing malfunctioning components.</li>
-                </ul>
-            </div>
-            <div class="card-custom">
-                <h4> Biomedical Engineer Intern</h4>
-                <p>MPCS (Sep 2021)</p>
-                <ul>
-                    <li>Planned medical equipment placement for healthcare facilities.</li>
-                    <li>Ensured compliance with regulatory standards.</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="mt-5">
-            <h2 class="section-title fade-in">
-                <a class="emoji-btn" href="https://www.linkedin.com/in/mohamed-moussa-bedir/details/projects/" target="_blank">🚀</a>
-                Projects
-            </h2>
-            <div class="card-custom">
-                <h4>Smart Medical Walker (SMW)</h4>
-                <p>Sep 2023 – Jan 2024</p>
-                <ul>
-                    <li>Designed a smart walker with distance, speed, and weight sensors for elderly.</li>
-                    <li>Position: Designer and Clinical Engineering Researcher</li>
-                    <li>Grade: Excellent</li>
-                </ul>
-            </div>
-            <div class="card-custom">
-                <h4>GRADUS Rehabilitation Progress Tracking App</h4>
-                <p>Mar 2024 – Jul 2024</p>
-                <ul>
-                    <li>Developed a tracking app to monitor rehabilitation progress for patients.</li>
-                    <li>Position: Team Leader & Developer</li>
-                    <li>Grade: Excellent</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-<section id="skills" class="mt-5">
-    <h2 class="section-title fade-in">💡 Skills</h2>
-    <div class="skills-list">
-        <!-- Existing skills -->
-        <div class="skill-item">
-            <i class="fas fa-cogs fa-3x"></i>
-            <p>Project Management</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-hospital-alt fa-3x"></i>
-            <p>Medical Equipment Maintenance</p>
-        </div>
-        
-        <!-- Additional skills -->
-        <div class="skill-item">
-            <i class="fas fa-user-md fa-3x"></i>
-            <p>Healthcare Management</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-microchip fa-3x"></i>
-            <p>Embedded Systems</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-sliders-h fa-3x"></i>
-            <p>Calibration</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-clock fa-3x"></i>
-            <p>Time Management</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-lightbulb fa-3x"></i>
-            <p>Creative Problem Solving</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-users fa-3x"></i>
-            <p>Team Building & Leadership</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-brain fa-3x"></i>
-            <p>Creativity and Innovation</p>
-        </div>
-        <div class="skill-item">
-            <i class="fas fa-handshake fa-3x"></i>
-            <p>Public Relations</p>
-        </div>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#top">Mohamed Moussa Bedir</a>
+<ul class="menu" id="menu"><li><a href="#numbers">Impact</a></li><li><a href="#journey">Journey</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#mindset">Mindset</a></li><li><a href="#learning">Learning</a></li><li><a href="#contact">Contact</a></li></ul>
+<button class="pill" id="theme" type="button" aria-label="Switch to light theme">Light</button>
+<button class="pill burger" aria-expanded="false" aria-controls="menu">Menu</button>
+</nav><div class="prog" id="prog" aria-hidden="true"></div></header>
+<main id="main">
+<section class="hero" id="top">
+<div class="wrap hg">
+<div>
+<h1><span>Medical</span><span class="out">technology,</span><span>made human.</span></h1>
+<div class="cap" id="cap" aria-live="polite"></div>
+<div class="cta"><a class="btn f" href="#journey">Explore my work</a><a class="btn" href="#contact">Let's connect</a></div>
+<p class="hint">Tap a role around my photo.</p>
+</div>
+<div class="gantry" id="gantry">
+<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49"/><circle cx="50" cy="50" r="45"/><circle class="a" cx="50" cy="50" r="49" pathLength="300"/><circle class="b" cx="50" cy="50" r="45" pathLength="400" transform="rotate(150 50 50)"/></svg>
+<img src="https://github.com/mohamed123vfvfwv/portfolio/raw/mohamed123vfvfwv-patch-1/kk.jpg" alt="Portrait of Mohamed Moussa Bedir" width="330" height="330" onerror="this.hidden=true">
+<button class="role r1" type="button" data-r="in" aria-pressed="true">In-theatre</button>
+<button class="role r2" type="button" data-r="cu" aria-pressed="false">Customer engagement</button>
+<button class="role r3" type="button" data-r="ma" aria-pressed="false">Maintenance</button>
+</div>
+</div>
+<div class="mon" aria-hidden="true"><svg viewBox="0 0 2400 140" id="wave"><path id="wp" d=""/></svg></div>
 </section>
 
+<section id="numbers"><div class="wrap">
+<h2 class="rv">The short version.</h2>
+<div class="nums rv">
+<div class="num"><b data-n="120" data-s="+">120+</b><span>open and closed procedures supported</span></div>
+<div class="num"><b data-n="7">7</b><span>roles and internships in hospitals, industry and sales</span></div>
+<div class="num"><b data-n="2">2</b><span>languages: Arabic and English</span></div>
+</div></div></section>
 
+<section id="journey" class="alt"><div class="wrap">
+<h2 class="rv">Scroll my<br><span class="out">heartbeat.</span></h2>
+<div class="chart" id="chart">
+<svg class="spine" id="spine" aria-hidden="true"><path class="g" id="sg"/><path id="sp"/></svg>
+<article class="job top"><h3>Application Specialist</h3><p class="m">Atrees International, Dubai and Abu Dhabi, Jun 2025 – Aug 2026</p><p>Installed and operated cryoablation, neurosurgical, orthopedic and pain devices in hospitals including Cleveland Clinic, SKMC, Al Rahba and Burjeel. Supported 120+ procedures beside surgeons, anesthesiologists and pain specialists, trained clinical teams, ran service and represented the company at conferences.</p><ul class="tags"><li>Cryoablation</li><li>120+ procedures</li><li>Clinician training</li></ul></article>
+<article class="job"><h3>Biomedical Sales Representative</h3><p class="m">Gulf Cryo, Northern Emirates, Jan – May 2025</p><p>Built client relationships, wrote proposals, ran presentations and tracked leads in Microsoft Dynamics 365 CRM.</p><ul class="tags"><li>Sales</li><li>CRM</li><li>Proposals</li></ul></article>
+<article class="job"><h3>Biomedical Engineer Intern</h3><p class="m">Ajman Specialty General Hospital, Nov – Dec 2024</p><p>Supported JCI accreditation with maintenance and documentation, repaired ultrasound, physiotherapy and radiology devices, and handled recalls in line with FDA and MOH guidelines.</p><ul class="tags"><li>JCI</li><li>Maintenance</li><li>Recalls</li></ul></article>
+<article class="job"><h3>Service Engineer Intern</h3><p class="m">Siemens Healthineers, Egypt, Jan – Feb 2024</p><p>Maintained and calibrated MRI and CT scanners, and helped cut downtime through troubleshooting.</p><ul class="tags"><li>MRI</li><li>CT</li><li>Calibration</li></ul></article>
+<article class="job"><h3>Clinical Engineer Intern</h3><p class="m">EHS, Sep 2023</p><p>Worked on equipment reliability and safety in patient care, linking engineers and clinicians.</p><ul class="tags"><li>Safety</li><li>Workflow</li></ul></article>
+<article class="job"><h3>Biomedical Technician Intern</h3><p class="m">MAVEC Company, Jul 2022</p><p>Diagnosed faults in medical devices and helped repair or replace failing components.</p><ul class="tags"><li>Diagnostics</li><li>Repair</li></ul></article>
+<article class="job"><h3>Biomedical Engineer Intern</h3><p class="m">MPCS, Sep 2021</p><p>Planned medical equipment placement for healthcare facilities with regulatory standards in mind.</p><ul class="tags"><li>Planning</li><li>Compliance</li></ul></article>
+</div></div></section>
 
-      <!-- Certifications Section -->
-<section id="certifications" class="mt-5">
-    <h2 class="section-title fade-in">
-        <a class="emoji-btn" href="https://www.linkedin.com/in/mohamed-moussa-bedir/details/certifications/" target="_blank">📜</a>
-        Certifications
-    </h2>
-    <div id="certifications-slider" class="slider">
-        <!-- Certification 1 -->
-        <div class="slider-item">
-            <div class="slider-card">
-                <i class="fas fa-flask fa-3x"></i>
-                <h4>Decontamination and Sterilization of Medical Devices</h4>
-                <p class="certification-issued-by">Issued by: WHO</p>
-            </div>
-        </div>
-        <!-- Certification 2 -->
-        <div class="slider-item">
-            <div class="slider-card">
-                <i class="fas fa-heartbeat fa-3x"></i>
-                <h4>What a Biomedical Service Engineer Needs to Know</h4>
-                <p class="certification-issued-by">Issued by: KSUMC</p>
-            </div>
-        </div>
-        <!-- Certification 3 -->
-        <div class="slider-item">
-            <div class="slider-card">
-                <i class="fab fa-microsoft fa-3x"></i>
-                <h4>Discover and Upgrade Your Skills</h4>
-                <p class="certification-issued-by">Issued by: Microsoft</p>
-            </div>
-        </div>
-        <!-- Certification 4 -->
-        <div class="slider-item">
-            <div class="slider-card">
-                <i class="fas fa-building fa-3x"></i>
-                <h4>Work Environment Keys</h4>
-                <p class="certification-issued-by">Issued by: Microsoft</p>
-            </div>
-        </div>
-        <!-- Certification 5 -->
-        <div class="slider-item">
-            <div class="slider-card">
-                <i class="fas fa-chart-line fa-3x"></i>
-                <h4>Marketing and Sales</h4>
-                <p class="certification-issued-by">Issued by: Microsoft</p>
-            </div>
-        </div>
-        <!-- Certification 6 -->
-        <div class="slider-item">
-            <div class="slider-card">
-                <i class="fas fa-star fa-3x"></i>
-                <h4>Being Unique in Your Career</h4>
-                <p class="certification-issued-by">Issued by: Microsoft</p>
-            </div>
-        </div>
-    </div>
-</section>
+<section id="skills"><div class="wrap">
+<h2 class="rv">What I bring.</h2>
+<div class="blobs">
+<div class="blob"><h3>In the room</h3><ul><li>In-theatre support</li><li>Device installation</li><li>Clinician training</li><li>Product demos</li></ul></div>
+<div class="blob"><h3>Behind the device</h3><ul><li>Preventive maintenance</li><li>Troubleshooting</li><li>Calibration</li><li>Recalls and compliance</li></ul></div>
+<div class="blob"><h3>Across the table</h3><ul><li>Client relationships</li><li>Proposals</li><li>Dynamics 365 CRM</li><li>Conferences</li></ul></div>
+<div class="blob"><h3>Building</h3><ul><li>Embedded systems</li><li>App development</li><li>Project management</li><li>Team leadership</li></ul></div>
+</div></div></section>
 
-        <!-- Extracurricular Activities -->
-        <section id="extracurricular" class="mt-5">
-            <h2 class="section-title fade-in">🎯 Extracurricular Activities</h2>
-            <ul>
-                <li><strong>Public Relations</strong>, BMS (Biomedical Engineering Society) (Oct 2021)
-                    <ul>
-                        <li>Contacted and followed up with stakeholders.</li>
-                        <li>Organized conferences.</li>
-                    </ul>
-                </li>
-                <li><strong>Public Relations</strong>, MUNITOR MUST (Dec 2020)
-                    <ul>
-                        <li>Provided free educational materials to students.</li>
-                        <li>Organized student activities.</li>
-                    </ul>
-                </li>
-            </ul>
-        </section>
+<section id="projects" class="alt"><div class="wrap">
+<h2 class="rv">Two things I built.</h2>
+<div class="pj">
+<article class="pc rv"><svg class="walk" viewBox="0 0 100 100" aria-hidden="true"><path d="M20 90V40h60v50M20 40l-6-14M80 40l6-14M10 26h8M82 26h8"/><circle class="s" cx="50" cy="62" r="8"/></svg><h3>Smart Medical Walker</h3><p>A walker with distance, speed and weight sensors, designed for elderly and disabled users.</p><p class="rl">Designer and clinical engineering researcher. Sep 2023 – Jan 2024. Grade: Excellent.</p></article>
+<article class="pc rv"><div class="art" aria-hidden="true"><i style="--h:35%"></i><i style="--h:55%"></i><i style="--h:50%"></i><i style="--h:75%"></i><i style="--h:90%"></i></div><h3>Gradus</h3><p>An app that lets rehabilitation patients see their own progress.</p><p class="rl">Team leader and developer. Mar – Jul 2024. Grade: Excellent.</p></article>
+</div></div></section>
 
-        <!-- Residency and Nationality Section -->
-        <section id="nationality" class="mt-5">
-            <h2 class="section-title fade-in">🌍 Residency & Nationality</h2>
-            <p>UAE Resident 🇦🇪</p>
-            <p>Egyptian National 🇪🇬</p>
-        </section>
-    </main>
+<section id="mindset"><div class="wrap">
+<h2 class="rv">How I work.</h2>
+<div class="big">
+<div tabindex="0" style="--c:var(--ice)">Understand<small>Know how the device works and where it can fail.</small></div>
+<div tabindex="0" style="--c:var(--sun)">Listen<small>Surgeons, nurses and engineers each need something different.</small></div>
+<div tabindex="0" style="--c:var(--co)">Translate<small>Turn technical detail into clear value.</small></div>
+</div></div></section>
 
-    <!-- Scroll-to-Top Button -->
-    <button class="scroll-to-top" onclick="scrollToTop()">⬆️</button>
+<section id="learning" class="alt"><div class="wrap">
+<h2 class="rv">Always learning.</h2>
+<div class="deg rv"><b>B.Eng. Biomedical Engineering</b>MUST University, Egypt, 2019 – 2024. Grade: B (Very Good)</div>
+<div class="cols">
+<div class="rv"><h3>Courses</h3><div class="cloud"><span>Biomedical Service Engineer: KSU Medical City</span><span>Decontamination and sterilization: WHO</span><span>Discover and upgrade your skills: Microsoft</span><span>Being unique in your career: Microsoft</span><span>Work environment keys: Microsoft</span><span>Marketing and sales: Microsoft</span></div></div>
+<div class="rv"><h3>Beyond class</h3><div class="cloud"><span>PR, Biomedical Engineering Society (2021)</span><span>PR, MUNITOR MUST (2020)</span><span>UAE resident, Egyptian national</span><span>Arabic: mother tongue</span><span>English: advanced</span><span>Valid driving license</span></div></div>
+</div></div></section>
 
-    <!-- Footer Section -->
-    <footer class="bg-dark text-light text-center p-4">
-        <p>&copy; 2024 Mohamed Moussa Bedir. All rights reserved.</p>
-    </footer>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-        // Scroll-to-Top Button Logic
-        const scrollToTopButton = document.querySelector('.scroll-to-top');
-
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 300) {
-                scrollToTopButton.style.display = 'flex';
-            } else {
-                scrollToTopButton.style.display = 'none';
-            }
-        });
-
-        function scrollToTop() {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-    </script>
-     <script>
-     document.addEventListener('DOMContentLoaded', function () {
-    const sliderCards = document.querySelectorAll('.slider-card');
-    let currentIndex = 0;
-
-    function highlightText() {
-        // Remove the 'active' class from all cards
-        sliderCards.forEach(card => {
-            const title = card.querySelector('h4');
-            const issuedBy = card.querySelector('.certification-issued-by');
-            title.classList.remove('active');
-            issuedBy.classList.remove('active');
-        });
-
-        // Add the 'active' class to the current card
-        const currentCard = sliderCards[currentIndex];
-        const title = currentCard.querySelector('h4');
-        const issuedBy = currentCard.querySelector('.certification-issued-by');
-        title.classList.add('active');
-        issuedBy.classList.add('active');
-
-        // Move to the next card
-        currentIndex = (currentIndex + 1) % sliderCards.length; // Loop back to the first card
-    }
-
-    // Highlight the first card initially
-    highlightText();
-
-    // Change highlight every 2 seconds
-    setInterval(highlightText, 2000);
-});
-
-     </script>
+<section id="contact" class="ct"><div class="wrap rv">
+<h2>Let's build something that helps patients.</h2>
+<div class="icons">
+<a class="ib e" href="mailto:mohamedmoussa11710@gmail.com" aria-label="Send me an email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span></a>
+<a class="ib p" href="tel:+971529184243" aria-label="Call me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span></a>
+<a class="ib l" id="li" href="#" hidden aria-label="Open my LinkedIn profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></svg><span>LinkedIn</span></a>
+</div>
+<p style="color:var(--mu)">References available upon request.</p>
+</div></section>
+</main>
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
+<footer>© <span id="yr">2026</span> Mohamed Moussa Bedir</footer>
+<script>
+const LINKS={linkedin:"https://www.linkedin.com/in/mohamed-moussa-bedir/"};
+(()=>{
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches,root=document.documentElement;
+$("#yr").textContent=new Date().getFullYear();
+const li=$("#li");if(LINKS.linkedin){li.href=LINKS.linkedin;li.target="_blank";li.rel="noopener noreferrer";li.hidden=false}
+// theme
+const th=$("#theme");
+function setTheme(t){root.dataset.theme=t;th.textContent=t==="dark"?"Light":"Dark";th.setAttribute("aria-label","Switch to "+(t==="dark"?"light":"dark")+" theme");try{localStorage.setItem("theme",t)}catch{}}
+let saved=null;try{saved=localStorage.getItem("theme")}catch{}
+setTheme(saved||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
+th.onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark");
+// menu
+const bg=$(".burger"),mn=$("#menu");
+bg.onclick=()=>bg.setAttribute("aria-expanded",mn.classList.toggle("open"));
+$$("#menu a").forEach(a=>a.onclick=()=>{mn.classList.remove("open");bg.setAttribute("aria-expanded","false")});
+// roles + waveform
+const P=(a,o)=>a.map(([x,y])=>[x+o,70+y]);
+const waves={
+in:[[0,0],[90,0],[100,-8],[110,0],[140,0],[148,8],[158,-62],[168,34],[176,0],[210,0],[222,-14],[240,0],[300,0]],
+cu:Array.from({length:31},(_,i)=>[i*10,Math.round(Math.sin(i/30*Math.PI*4)*26+Math.sin(i/30*Math.PI*12)*8)]),
+ma:[[0,0],[60,0],[60,-38],[120,-38],[120,0],[180,0],[180,38],[240,38],[240,0],[300,0]]};
+const roles={
+in:{c:"var(--ice)",t:"Application Specialist",x:"Installing, operating and supporting devices beside surgeons during procedures."},
+cu:{c:"var(--sun)",t:"Product specialist",x:"Training clinicians, running demonstrations and building lasting relationships with hospital teams."},
+ma:{c:"var(--co)",t:"Field service engineer",x:"Preventive maintenance, calibration, troubleshooting and compliance documentation."}};
+function setRole(k){
+ $$(".role").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===k));
+ root.style.setProperty("--rc",roles[k].c);
+ $("#cap").innerHTML="<b></b><span></span>";$("#cap b").textContent=roles[k].t;$("#cap span").textContent=roles[k].x;
+ let d="";for(let o=0;o<2400;o+=300)P(waves[k],o).forEach(([x,y],i)=>d+=(d?"L":"M")+x+" "+y);
+ $("#wp").setAttribute("d",d)}
+$$(".role").forEach(b=>b.onclick=()=>setRole(b.dataset.r));
+setRole("in");
+let ri=0;const order=["in","cu","ma"];
+const auto=setInterval(()=>{ri=(ri+1)%3;setRole(order[ri])},5000);
+$$(".role").forEach(b=>b.addEventListener("click",()=>clearInterval(auto)));
+if(rm)clearInterval(auto);
+// pointer parallax
+const g=$("#gantry");
+if(!rm&&matchMedia("(pointer:fine)").matches)addEventListener("pointermove",e=>{g.style.transform=`translate(${(e.clientX/innerWidth-.5)*14}px,${(e.clientY/innerHeight-.5)*14}px)`},{passive:true});
+// scroll-drawn spine
+const chart=$("#chart"),jobs=$$(".job"),sp=$("#sp"),sg=$("#sg"),svg=$("#spine");let len=1,ys=[];
+function build(){
+ const H=chart.offsetHeight;svg.setAttribute("viewBox",`0 0 60 ${H}`);svg.style.height=H+"px";
+ let d="M30 0";ys=jobs.map(j=>j.offsetTop+28);
+ ys.forEach(y=>{d+=` L30 ${y-26} L46 ${y-12} L14 ${y+10} L30 ${y+26}`});d+=` L30 ${H}`;
+ sp.setAttribute("d",d);sg.setAttribute("d",d);len=sp.getTotalLength();sp.style.strokeDasharray=len;draw()}
+function draw(){
+ const r=chart.getBoundingClientRect(),p=rm?1:Math.min(1,Math.max(0,(innerHeight*.7-r.top)/r.height));
+ sp.style.strokeDashoffset=len*(1-p);
+ jobs.forEach((j,i)=>j.classList.toggle("on",ys[i]/r.height<=p+.01))}
+// progress + totop
+const pr=$("#prog"),tt=$("#totop");
+function onScroll(){const m=document.documentElement.scrollHeight-innerHeight;pr.style.transform=`scaleX(${m>0?scrollY/m:0})`;tt.style.display=scrollY>600?"block":"none";draw()}
+addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",build);
+tt.onclick=()=>scrollTo({top:0});
+build();onScroll();if(document.fonts)document.fonts.ready.then(build);addEventListener("load",build);
+// reveal + counters
+const count=el=>{const n=+el.dataset.n,s=el.dataset.s||"";if(rm||n<3){el.textContent=n+s;return}let t0=null;const f=t=>{t0??=t;const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-k,3)))+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+if("IntersectionObserver"in window&&!rm){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");$$("[data-n]",e.target).forEach(count);io.unobserve(e.target)}}),{threshold:.15});
+ $$(".rv").forEach(r=>io.observe(r))}
+else $$(".rv").forEach(r=>r.classList.add("in"));
+})();
+</script>
 </body>
 </html>
