@@ -3,765 +3,310 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0a1316">
 <title>Mohamed Moussa Bedir | Biomedical Engineer</title>
-<meta name="description" content="Mohamed Moussa Bedir is a biomedical engineer working across medical technology, clinical support, equipment service and healthcare communication.">
+<meta name="description" content="Biomedical engineer in the UAE: 120+ procedures supported, devices installed, clinicians trained. Portfolio of Mohamed Moussa Bedir.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mohamed Moussa Bedir | Biomedical Engineer">
-<meta property="og:description" content="Medical technology, made human. A biomedical engineering portfolio focused on clinical technology, technical understanding and communication.">
-<meta name="twitter:card" content="summary">
+<meta property="og:description" content="Medical technology, made human.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%237fe0c8'/%3E%3Cpath d='M8 34h12l6-16 10 28 7-12h13' fill='none' stroke='%230a1316' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --ink:#0a1316;--ice:#7fe0c8;--co:#ff7a59;--sun:#ffd166;--lil:#b9a7ff;
-  --bg:#0a1316;--card:#12242a;--card2:#172d34;--tx:#f1efe8;--mu:#9fb4b4;
-  --line:#284149;--ac:#7fe0c8;--rc:#7fe0c8;
-  --hd:"Bricolage Grotesque",Impact,system-ui,sans-serif;
-  --bd:"Instrument Sans",system-ui,sans-serif;
-  --shadow:0 22px 70px rgba(0,0,0,.18);
-}
-[data-theme="light"]{
-  --bg:#f1eee6;--card:#fffdf8;--card2:#e8e4d9;--tx:#10201f;--mu:#52625d;
-  --line:#d3cebf;--ac:#0b7a66;--shadow:0 22px 70px rgba(38,47,39,.08);
-}
+:root{--ink:#0a1316;--ice:#7fe0c8;--co:#ff7a59;--sun:#ffd166;--lil:#b9a7ff;--rc:var(--ice);
+--bg:#0a1316;--card:#12242a;--tx:#f1efe8;--mu:#9fb4b4;--line:#284149;--ac:#7fe0c8;
+--hd:"Bricolage Grotesque",Impact,system-ui,sans-serif;--bd:"Instrument Sans",system-ui,sans-serif}
+[data-theme=light]{--bg:#f1eee6;--card:#fffdf8;--tx:#10201f;--mu:#52625d;--line:#d3cebf;--ac:#0b7a66}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:82px}
-body{background:var(--bg);color:var(--tx);font:400 1.04rem/1.65 var(--bd);overflow-x:hidden;transition:background .35s,color .35s}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:radial-gradient(var(--mu) .55px,transparent .55px);background-size:18px 18px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font:400 1.05rem/1.6 var(--bd);overflow-x:hidden;transition:background .4s,color .4s}
 a{color:inherit}
-button{font:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
-::selection{background:var(--ice);color:var(--ink)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
-section{padding:clamp(4.5rem,9vw,7.8rem) 0}
-h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:.98;letter-spacing:-.035em}
-h2{font-size:clamp(2.55rem,7vw,5.5rem);margin-bottom:2.2rem}
-.out{color:transparent;-webkit-text-stroke:2px var(--tx);paint-order:stroke fill}
-[data-theme="dark"] .out,[data-theme="dark"] .big-word{-webkit-text-stroke-width:2.5px}
-.kicker{display:inline-flex;align-items:center;gap:.65rem;color:var(--ac);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-.kicker::before{content:"";width:27px;height:2px;background:currentColor}
-.muted{color:var(--mu)}
-.skip{position:absolute;left:-999px;top:8px;background:var(--sun);color:#000;padding:.65rem 1rem;z-index:100;border-radius:8px}.skip:focus{left:8px}
-/* navigation */
-header{position:fixed;inset:0 0 auto;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
-nav{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:1rem}
-.logo{font:800 1.08rem var(--hd);text-decoration:none;white-space:nowrap;letter-spacing:-.02em}
-.menu{display:flex;align-items:center;gap:clamp(.8rem,1.7vw,1.45rem);list-style:none;padding:0;margin-left:auto}
-.menu a{text-decoration:none;color:var(--mu);font-size:.9rem;transition:color .2s}
-.menu a:hover{color:var(--ac)}
-.nav-actions{display:flex;align-items:center;gap:.6rem}
-.pill{background:none;border:1.5px solid var(--line);color:var(--tx);border-radius:99px;padding:.42rem .9rem;font-size:.88rem;cursor:pointer;transition:border-color .2s,transform .2s}
-.pill:hover{border-color:var(--ac);transform:translateY(-1px)}
+section{padding:clamp(4rem,9vw,7.5rem) 0}
+h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:.98;letter-spacing:-.03em}
+h2{font-size:clamp(2.5rem,7vw,5.5rem);margin-bottom:2.5rem}
+.out{color:color-mix(in srgb,var(--tx) 10%,transparent);-webkit-text-stroke:2px var(--tx);paint-order:stroke fill}
+[data-theme=dark] .out,[data-theme=dark] .big div{-webkit-text-stroke-width:2.5px}
+h2{color:var(--tx)}
+.skip{position:absolute;left:-999px;background:var(--sun);color:#000;padding:.5rem 1rem;z-index:99}.skip:focus{left:8px}
+header{position:fixed;inset:0 0 auto;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px)}
+nav{display:flex;justify-content:space-between;align-items:center;height:62px;gap:1rem}
+.logo{font:800 1.1rem var(--hd);text-decoration:none}
+.menu{display:flex;gap:1.4rem;list-style:none;padding:0;margin-left:auto}
+.menu a{text-decoration:none;color:var(--mu);font-size:.93rem}.menu a:hover{color:var(--ac)}
+.pill{background:none;border:1.5px solid var(--line);color:var(--tx);border-radius:99px;padding:.4rem .9rem;font:inherit;font-size:.9rem;cursor:pointer}
+.pill:hover{border-color:var(--ac)}
 .burger{display:none}
 .prog{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--rc);transform:scaleX(0);transform-origin:left}
 /* hero */
-.hero{min-height:100svh;padding:8.5rem 0 0;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
-.hero::after{content:"MM / BME";position:absolute;right:-.08em;top:17%;font:800 clamp(7rem,20vw,19rem)/.8 var(--hd);letter-spacing:-.1em;color:color-mix(in srgb,var(--tx) 3%,transparent);pointer-events:none;z-index:-1;white-space:nowrap}
-.hg{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.hero{min-height:100svh;padding:6.5rem 0 0;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.hg{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,5.6rem)}
 .hg>*{min-width:0}
-.hero h1{font-size:clamp(3.4rem,7.5vw,7.2rem);margin-top:1rem}
 .hero h1 span{display:block}
-.hero h1 span:last-child{white-space:nowrap}
-.cap{margin:1.65rem 0 1.7rem;max-width:42ch;font-size:1.12rem;min-height:5.2em}
-.cap b{color:var(--rc);font:800 1.35rem/1.15 var(--hd);display:block;margin-bottom:.45rem}
-.cap span{color:var(--mu)}
-.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.15rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.86rem 1.35rem;border-radius:99px;border:2px solid var(--ac);text-decoration:none;font-weight:700;background:none;color:var(--tx);cursor:pointer;transition:transform .2s,background .2s,color .2s,border-color .2s}
-.btn:hover{background:var(--ice);color:var(--ink);border-color:var(--ice);transform:translateY(-3px) rotate(-1deg)}
+.cap{margin:1.6rem 0 1.8rem;max-width:40ch;font-size:1.2rem;min-height:5.2em}
+.cap b{color:var(--rc);font-family:var(--hd);font-size:1.5rem;display:block;line-height:1.1;margin-bottom:.3rem}
+.hint{color:var(--mu);font-size:.9rem}
+.btn{display:inline-block;padding:.9rem 1.5rem;border-radius:99px;border:2px solid var(--ac);text-decoration:none;font-weight:600;background:none;color:var(--tx);cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{background:var(--ice);color:var(--ink);border-color:var(--ice);transform:rotate(-2deg) scale(1.04)}
 .btn.f{background:var(--ice);color:var(--ink);border-color:var(--ice)}
-.hint{color:var(--mu);font-size:.88rem}
-.gwrap{position:relative;width:min(100%,460px);justify-self:center;padding:1rem}
-.gantry{position:relative;width:100%;aspect-ratio:1;isolation:isolate}
-.gantry::before,.gantry::after{content:"";position:absolute;border:1px solid var(--line);border-radius:50%;inset:7%;z-index:-1}
-.gantry::after{inset:20%;border-style:dashed;opacity:.6}
-.ring{position:absolute;inset:0;width:100%;height:100%;transform-box:view-box;transform-origin:50% 50%;animation:spin 52s linear infinite;backface-visibility:hidden}
-.ring circle{fill:none;stroke:var(--line);stroke-width:1}
-.ring .a{stroke:var(--rc);stroke-width:5;stroke-linecap:round;stroke-dasharray:110 300}
-.ring .b{stroke:var(--co);stroke-width:4;stroke-linecap:round;stroke-dasharray:50 400}
-.portrait-fallback{position:absolute;inset:14%;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,var(--card2),var(--card));color:var(--ac);font:800 clamp(4rem,9vw,7rem)/1 var(--hd);border:1px solid var(--line)}
-.gantry img{position:absolute;inset:14%;width:72%;height:72%;object-fit:cover;border-radius:50%;border:5px solid var(--bg);box-shadow:var(--shadow)}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.gwrap{position:relative;width:min(100%,440px);justify-self:center}
+.gantry{position:relative;width:100%;aspect-ratio:1}
 .roles{position:absolute;inset:0;pointer-events:none}
-.role{pointer-events:auto;white-space:nowrap;position:absolute;border:0;border-radius:99px;padding:.58rem 1rem;font:700 clamp(.76rem,1.4vw,.9rem) var(--bd);cursor:pointer;background:var(--card);color:var(--tx);box-shadow:0 0 0 2px var(--line);transition:transform .25s,background .3s,box-shadow .3s}
-.role:hover{transform:scale(1.06)}
-.role[aria-pressed="true"]{background:var(--rc);color:var(--ink);box-shadow:0 0 0 4px color-mix(in srgb,var(--rc) 28%,transparent);transform:scale(1.08)}
-.r1{top:0;left:50%;translate:-50% 0}.r2{bottom:7%;right:-2%}.r3{bottom:7%;left:-2%}
+.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 50s linear infinite}
+.ring circle{fill:none;stroke:var(--line);stroke-width:1}
+.ring .a{stroke:var(--rc);stroke-width:5;stroke-linecap:round;stroke-dasharray:110 300;}
+.ring .b{stroke:var(--co);stroke-width:4;stroke-linecap:round;stroke-dasharray:50 400}
+.gantry img{position:absolute;inset:13%;width:74%;height:74%;object-fit:cover;border-radius:50%}
+.role{pointer-events:auto;white-space:nowrap;position:absolute;border:0;border-radius:99px;padding:.5rem 1rem;font:600 clamp(.78rem,2.3vw,.9rem) var(--bd);cursor:pointer;background:var(--card);color:var(--tx);box-shadow:0 0 0 2px var(--line);transition:transform .25s,background .3s,box-shadow .3s}
+.role:hover{transform:scale(1.08)}
+.role[aria-pressed=true]{background:var(--rc);color:var(--ink);box-shadow:0 0 0 4px color-mix(in srgb,var(--rc) 30%,transparent);transform:scale(1.1)}
+.r1{top:-2%;left:50%;translate:-50% 0}.r2{bottom:-1%;right:0}.r3{bottom:-1%;left:0}
 @keyframes spin{to{transform:rotate(360deg)}}
-.mon{margin-top:2rem;height:112px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.mon svg{display:block;width:2400px;height:112px;animation:scrollx 8s linear infinite}
+.mon{margin-top:2rem;height:140px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mon svg{display:block;width:2400px;height:140px;animation:scrollx 3.6s linear infinite}
 .mon path{fill:none;stroke:var(--rc);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
 .ring,.mon svg{will-change:transform}
-@keyframes scrollx{to{transform:translateX(-600px)}}
-/* impact */
-.impact-head{display:flex;align-items:end;justify-content:space-between;gap:2rem;margin-bottom:2.4rem}
-.impact-head h2{margin:0;max-width:12ch}
-.impact-head p{max-width:32ch;color:var(--mu)}
-.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.num{min-height:260px;aspect-ratio:1.1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:var(--ink);padding:1.5rem;animation:morph 10s ease-in-out infinite;transition:transform .3s;position:relative;overflow:hidden}
-.num:hover{transform:translateY(-7px) rotate(-1deg)}
+@keyframes scrollx{to{transform:translateX(-300px)}}
+/* numbers */
+.nums{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center}
+.num{width:clamp(210px,28vw,310px);aspect-ratio:1;display:grid;place-content:center;text-align:center;color:var(--ink);padding:1.5rem;animation:morph 9s ease-in-out infinite;transition:transform .3s}
+.num:hover{transform:scale(1.07)}
+.num b{font:800 clamp(3.5rem,8vw,6rem) var(--hd);line-height:1}
+.num span{font-weight:600;max-width:16ch;margin:auto}
 .num:nth-child(1){background:var(--ice)}.num:nth-child(2){background:var(--co);animation-delay:-3s}.num:nth-child(3){background:var(--sun);animation-delay:-6s}
-.num b{font:800 clamp(3.8rem,8vw,6.5rem)/.95 var(--hd);letter-spacing:-.06em}
-.num span{font-weight:700;max-width:17ch;margin-top:.85rem;line-height:1.35}
-.num small{position:absolute;right:1.2rem;top:1rem;font-size:.72rem;letter-spacing:.1em;font-weight:700;opacity:.6}
-@keyframes morph{0%,100%{border-radius:60% 40% 55% 45%/50% 60% 40% 50%}50%{border-radius:42% 58% 45% 55%/58% 42% 58% 42%}}
-/* section labels and timeline */
+@keyframes morph{0%,100%{border-radius:60% 40% 55% 45%/50% 60% 40% 50%}50%{border-radius:40% 60% 45% 55%/60% 40% 60% 40%}}
+/* chart */
 .alt{background:var(--card)}
-.section-intro{color:var(--mu);max-width:56ch;margin:-1.15rem 0 2.2rem}
 .chart{position:relative;padding-left:76px}
-.spine{position:absolute;left:0;top:0;width:60px;overflow:visible}
-.spine path{fill:none;stroke:var(--ac);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.spine{position:absolute;left:0;top:0;width:60px}
+.spine path{fill:none;stroke:var(--ac);stroke-width:2.5;stroke-linejoin:round}
 .spine .g{stroke:var(--line);stroke-dasharray:none}
-.job{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:30px 8px 30px 8px;padding:1.65rem 1.8rem;margin-bottom:1.25rem;box-shadow:0 10px 30px rgba(0,0,0,.04);transition:border-color .35s,transform .3s,background .45s,color .45s}
-.job:hover{border-color:var(--ac);transform:translateX(5px)}
-.job::before{content:"";position:absolute;left:-52px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--line);transition:all .35s}
-.job.on::before{background:var(--co);border-color:var(--co);box-shadow:0 0 0 6px color-mix(in srgb,var(--co) 23%,transparent)}
-.job h3{font-size:clamp(1.45rem,3vw,2.1rem);margin-bottom:.25rem}
-.job .m{color:var(--ac);font-weight:700;font-size:.93rem;margin-bottom:.65rem}
-.job p{color:var(--mu);max-width:70ch}
+.job{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:30px 8px 30px 8px;padding:1.6rem 1.8rem;margin-bottom:1.4rem;transition:border-color .3s,transform .3s}
+.job:hover{border-color:var(--ac);transform:translateX(6px)}
+.job::before{content:"";position:absolute;left:-52px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--line);transition:all .4s}
+.job.on::before{background:var(--co);border-color:var(--co);box-shadow:0 0 0 6px color-mix(in srgb,var(--co) 25%,transparent)}
+.job h3{font-size:clamp(1.4rem,3vw,2.1rem);margin-bottom:.2rem}
+.job .m{color:var(--ac);font-weight:600;font-size:.95rem;margin-bottom:.6rem}
+.job p{color:var(--mu);max-width:62ch}
+.job{transition:border-color .4s,transform .3s,background .5s,color .5s}
 .job.on{background:var(--jc);color:var(--ink);border-color:var(--jc)}
 .job.on .m,.job.on p{color:var(--ink)}
 .job:nth-of-type(7n+1){--jc:var(--ice)}.job:nth-of-type(7n+2){--jc:var(--sun)}.job:nth-of-type(7n+3){--jc:var(--co)}.job:nth-of-type(7n+4){--jc:var(--lil)}.job:nth-of-type(7n+5){--jc:var(--ice)}.job:nth-of-type(7n+6){--jc:var(--sun)}.job:nth-of-type(7n+7){--jc:var(--co)}
-.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.95rem;list-style:none;padding:0}
-.tags li{border:1px solid currentColor;border-radius:99px;padding:.17rem .75rem;font-size:.82rem;font-weight:600}
-/* expertise */
-.blobs{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
-.blob{min-height:290px;padding:1.6rem 1.45rem;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;animation:morph 11s ease-in-out infinite;transition:transform .3s;position:relative;overflow:visible;min-width:0}
-.blob:hover{transform:translateY(-6px) rotate(-1deg)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem;list-style:none;padding:0}
+.tags li{border:1px solid currentColor;border-radius:99px;padding:.15rem .75rem;font-size:.82rem}
+/* blobs */
+.blobs{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.blob{aspect-ratio:1/1.05;padding:2rem 1.6rem;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;animation:morph 9s ease-in-out infinite;transition:transform .3s}
+.blob:hover{transform:scale(1.04)}
 .blob:nth-child(1){background:var(--ice)}.blob:nth-child(2){background:var(--sun);animation-delay:-2s}.blob:nth-child(3){background:var(--co);animation-delay:-4s}.blob:nth-child(4){background:var(--lil);animation-delay:-6s}
-.blob>div,.blob ul{min-width:0}.blob .index{font:700 .8rem var(--bd);letter-spacing:.13em;opacity:.7}
-.blob .glyph{width:54px;height:54px;margin:.8rem 0 1.3rem}
-.blob .glyph *{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.blob h3{font-size:clamp(1.55rem,2.3vw,2rem);margin-bottom:.9rem;letter-spacing:-.04em}
-.blob ul{list-style:none;padding:0;margin:0;font-weight:600;font-size:.94rem;line-height:1.75;width:100%}.blob li{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.blob h3{font-size:1.9rem}.blob ul{list-style:none;padding:0;font-weight:600;font-size:.95rem}
 /* projects */
-.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:stretch}
-.project-card{background:var(--bg);border:1px solid var(--line);border-radius:10px 54px 10px 54px;padding:clamp(1.4rem,3vw,2.2rem);overflow:hidden;position:relative;display:flex;flex-direction:column;min-width:0}
-.project-card:nth-child(2){border-radius:54px 10px 54px 10px}
-.project-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ac);font-size:.75rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
-.project-art{height:210px;margin:1.35rem 0 1.4rem;background:var(--card);border:1px solid var(--line);border-radius:12px;position:relative;display:grid;place-items:center;overflow:hidden}
-.project-art::before,.project-art::after{content:"";position:absolute;width:230px;height:230px;border:1px solid var(--line);border-radius:50%;opacity:.65}
-.project-art::after{width:165px;height:165px;border-style:dashed}
-.project-art svg{position:relative;z-index:1;width:min(82%,310px);height:175px}
-.project-art svg *{fill:none;stroke:var(--ac);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.project-art svg .hot{stroke:var(--co)}
-.project-art svg .sun{stroke:var(--sun)}
-.project-art svg .fill-ice{fill:color-mix(in srgb,var(--ice) 18%,transparent);stroke:var(--ice)}
-.project-art .art-label{position:absolute;z-index:2;background:var(--bg);border:1px solid var(--line);padding:.28rem .55rem;border-radius:99px;font-size:.68rem;font-weight:700;letter-spacing:.05em;color:var(--tx)}
-.project-art .lab-a{top:16%;left:7%}.project-art .lab-b{right:6%;top:25%}.project-art .lab-c{bottom:12%;left:15%}
-.project-card h3{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:.65rem}
-.project-summary{color:var(--mu);margin-bottom:1.1rem;max-width:54ch}
-.case-list{display:grid;gap:.85rem;margin-top:auto}
-.case-row{border-top:1px solid var(--line);padding-top:.8rem;display:grid;grid-template-columns:105px 1fr;gap:.8rem;font-size:.92rem}
-.case-row b{color:var(--ac);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}
-.case-row span{color:var(--mu)}
-.project-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem;margin-top:1.2rem;color:var(--mu);font-size:.83rem}
-.grade{display:inline-flex;align-items:center;border-radius:99px;padding:.25rem .7rem;background:var(--card2);color:var(--tx);font-weight:700}
-/* mindset and brand bridge */
-.big{display:grid;gap:.2rem;margin-top:1rem}
-.big-word{font:800 clamp(3.2rem,10vw,8.5rem)/.94 var(--hd);color:color-mix(in srgb,var(--tx) 8%,transparent);-webkit-text-stroke:2px var(--tx);width:fit-content;transition:color .3s,-webkit-text-stroke-color .3s,transform .3s}
-.big-word:hover{color:var(--c);-webkit-text-stroke-color:var(--c);transform:translateX(1.3rem)}
-.big-word small{display:block;font:400 1rem/1.5 var(--bd);-webkit-text-stroke:0;color:var(--mu);max-width:42ch;margin:.45rem 0 1.1rem;letter-spacing:0}
-.bridge{background:var(--card);position:relative;overflow:hidden}
-.bridge::after{content:"VALUE";position:absolute;right:-.04em;bottom:-.2em;font:800 clamp(8rem,23vw,21rem)/.8 var(--hd);letter-spacing:-.09em;color:color-mix(in srgb,var(--tx) 3%,transparent);pointer-events:none}
-.bridge-wrap{position:relative;z-index:1}
-.bridge-title{max-width:1000px;font-size:clamp(3rem,8.5vw,8rem);line-height:.9;letter-spacing:-.065em;margin:1.2rem 0 1.7rem}
-.bridge-title em{font-style:normal;color:var(--ac)}
-.bridge-intro{max-width:62ch;color:var(--mu);font-size:1.15rem;margin-bottom:2.7rem}
-.bridge-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.bridge-step{border-top:1px solid var(--line);padding:1.1rem .3rem 0 0}
-.bridge-step .n{font:800 2.5rem/1 var(--hd);color:var(--co)}
-.bridge-step h3{font-size:1.5rem;margin:.8rem 0 .55rem}
-.bridge-step p{color:var(--mu);max-width:33ch;font-size:.96rem}
-.bridge-note{margin-top:2.2rem;padding:1rem 1.2rem;border-left:3px solid var(--ac);background:color-mix(in srgb,var(--bg) 48%,transparent);max-width:70ch;color:var(--mu);font-size:.91rem}
-/* education */
-.deg{background:var(--sun);color:var(--ink);border-radius:56px 8px 56px 8px;padding:clamp(1.5rem,4vw,2.4rem);margin-bottom:2.2rem;position:relative;overflow:hidden}
-.deg::after{content:"BME";position:absolute;right:1rem;bottom:-.35em;font:800 clamp(4rem,12vw,9rem)/1 var(--hd);opacity:.1;letter-spacing:-.08em}
-.deg b{font:800 clamp(1.8rem,4vw,3rem)/1 var(--hd);display:block;margin-bottom:.5rem;position:relative;z-index:1}
-.deg span{position:relative;z-index:1}
+.pj{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.pc{background:var(--bg);border-radius:8px 60px 8px 60px;padding:2rem;border:1px solid var(--line)}
+.pc:nth-child(2){border-radius:60px 8px 60px 8px}
+.pc h3{font-size:2rem;margin:1rem 0 .4rem}.pc p{color:var(--mu)}
+.pc .rl{color:var(--ac);font-weight:600;margin-top:.8rem}
+.art{height:120px;display:flex;align-items:flex-end;gap:10px}
+.art i{flex:1;background:var(--ice);border-radius:99px 99px 6px 6px;height:var(--h);transform-origin:bottom;animation:bar 3s ease-in-out infinite alternate}
+.art i:nth-child(even){background:var(--co)}
+@keyframes bar{from{transform:scaleY(.45)}}
+.walk{width:120px;height:120px}.walk *{fill:none;stroke:var(--ac);stroke-width:5;stroke-linecap:round}
+.walk .s{stroke:var(--co);transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+@keyframes ping{from{opacity:1}to{opacity:0;transform:scale(1.7)}}
+/* mindset */
+.big div{font:800 clamp(3rem,10vw,8.5rem)/1 var(--hd);color:color-mix(in srgb,var(--tx) 10%,transparent);-webkit-text-stroke:2px var(--tx);width:fit-content;transition:color .3s,-webkit-text-stroke-color .3s,transform .3s}
+.big div:hover,.big div:focus{color:var(--c);-webkit-text-stroke-color:var(--c);transform:translateX(1.5rem)}
+.big small{display:block;font:400 1rem var(--bd);-webkit-text-stroke:0;color:var(--mu);max-width:42ch;margin:.2rem 0 1rem}
+/* learn */
+.deg{background:var(--sun);color:var(--ink);border-radius:60px 8px 60px 8px;padding:2rem;margin-bottom:2rem}
+.deg b{font:800 clamp(1.8rem,4vw,3rem)/1 var(--hd);display:block;margin-bottom:.3rem}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
-.cols h3{font-size:1.55rem;margin-bottom:1rem}
+.cols h3{font-size:1.5rem;margin-bottom:1rem}
 .cloud{display:flex;flex-wrap:wrap;gap:.6rem}
-.cloud span{padding:.5rem .95rem;border-radius:99px;background:var(--bg);border:1px solid var(--line);font-size:.9rem;transition:background .2s,color .2s,transform .2s}
+.cloud span{padding:.5rem 1.1rem;border-radius:99px;background:var(--bg);border:1px solid var(--line);transition:all .2s}
 .cloud span:hover{background:var(--ice);color:var(--ink);transform:translateY(-3px)}
 /* contact */
-.ct{text-align:center;position:relative;overflow:hidden}
-.ct .kicker{justify-content:center}
-.ct h2{margin:1.2rem auto 2.4rem;max-width:15ch}
-.contact-line{color:var(--mu);max-width:48ch;margin:0 auto 1.7rem}
+.ct{text-align:center}.ct h2{margin-inline:auto;max-width:14ch}
 .icons{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(1rem,3vw,2rem);margin:1rem 0 2.5rem}
-.ib{width:clamp(118px,19vw,158px);aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.45rem;text-decoration:none;color:var(--ink);font-weight:700;transition:transform .25s,border-radius .4s}
-.ib svg{width:40px;height:40px}
+.ib{width:clamp(120px,22vw,170px);aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;text-decoration:none;color:var(--ink);font-weight:600;transition:transform .25s,border-radius .4s}
+.ib[hidden]{display:none}
+.ib svg{width:42px;height:42px}
 .ib.e{background:var(--ice)}.ib.p{background:var(--co)}.ib.l{background:var(--sun)}
-.ib:hover,.ib:focus-visible{transform:scale(1.08) rotate(-4deg);border-radius:42% 58% 55% 45%/50% 45% 55% 50%}
-.contact-email{display:inline-block;font:800 clamp(1.2rem,3.6vw,2.8rem)/1.2 var(--hd);text-decoration:none;border-bottom:3px solid var(--ac);padding-bottom:.35rem;overflow-wrap:anywhere;transition:color .2s}
-.contact-email:hover{color:var(--ac)}
-footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.88rem;border-top:1px solid var(--line)}
-.totop{position:fixed;right:1rem;bottom:1rem;width:48px;height:48px;border-radius:50%;border:0;background:var(--ice);color:var(--ink);font-size:1.3rem;cursor:pointer;display:none;z-index:40;box-shadow:var(--shadow)}
-.totop.show{display:block}
-/* reveal is only enabled when JavaScript is available */
-.rv{opacity:1;transform:none}
-.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-.js .rv.in{opacity:1;transform:none}
-@media(max-width:980px){
-  .menu{gap:.85rem}.menu a{font-size:.84rem}
-  .blobs{grid-template-columns:repeat(2,1fr)}
-}
+.ib:hover,.ib:focus-visible{transform:scale(1.1) rotate(-5deg);border-radius:42% 58% 55% 45%/50% 45% 55% 50%}
+footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.9rem}
+.totop{position:fixed;right:1rem;bottom:1rem;width:48px;height:48px;border-radius:50%;border:0;background:var(--ice);color:var(--ink);font-size:1.3rem;cursor:pointer;display:none;z-index:40}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media(max-width:860px){
-  .hg,.project-grid,.cols{grid-template-columns:1fr}
-  .hero{padding-top:7.5rem}
-  .hero h1{font-size:clamp(3.4rem,11vw,6.2rem)}
-  .hero h1 span:last-child{white-space:normal}
-  .gwrap{width:min(88%,390px);margin:1.2rem auto 2rem}
-  .cap{min-height:0}
-  .impact-head{display:block}.impact-head p{margin-top:1rem}
-  .project-card,.project-card:nth-child(2){border-radius:12px 42px 12px 42px}
-  .bridge-steps{gap:1.4rem}
-}
-@media(max-width:760px){
-  nav{min-height:64px}
-  .burger{display:inline-flex}
-  .menu{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:.55rem 1.25rem 1rem;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
-  .menu.open{display:flex}
-  .menu a{display:block;padding:.8rem 0;font-size:1rem}
-  .bridge-steps{grid-template-columns:1fr;gap:1.2rem}
-  .bridge-step p{max-width:58ch}
-}
-@media(max-width:560px){
-  .wrap{width:min(100% - 2rem,1180px)}
-  .logo{font-size:.98rem}
-  .hero{min-height:auto;padding-top:7rem}
-  .hero h1{font-size:clamp(3rem,14vw,5.3rem)}
-  .gwrap{width:min(90%,340px);margin:1rem auto 1.2rem}
-  .roles{position:static;display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;margin-top:1.35rem;pointer-events:auto}
-  .role{position:static;translate:none;padding:.5rem .8rem}
-  .nums{grid-template-columns:1fr;max-width:340px;margin-inline:auto}
-  .num{min-height:230px;aspect-ratio:1.15}
-  .blobs{grid-template-columns:minmax(0,1fr);gap:1rem}
-  .blob{min-height:0;height:auto;padding:1.35rem 1.25rem;justify-content:flex-start;gap:1rem;border-radius:26px 10px 26px 10px}
-  .blob>div{min-width:0}
-  .blob .glyph{width:46px;height:46px;margin:.55rem 0 .8rem}
-  .blob h3{font-size:clamp(1.5rem,6.5vw,1.85rem);line-height:1.08;margin-bottom:.45rem;overflow-wrap:break-word}
-  .blob ul{font-size:.96rem;line-height:1.55;display:grid;gap:.12rem}
-  .blob li{overflow-wrap:anywhere;word-break:normal}
-  .js .blob.rv{opacity:1;transform:none}
-  .chart{padding-left:54px}
-  .job{padding:1.25rem 1.1rem}
-  .job::before{left:-40px}
-  .spine{width:44px}
-  .case-row{grid-template-columns:88px 1fr}
-  .project-art{height:185px}
-  .cols{gap:2rem}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .rv,.js .rv{opacity:1;transform:none}
-}
+.hg,.pj,.cols{grid-template-columns:1fr}.blobs{grid-template-columns:1fr 1fr}
+.burger{display:block}.menu{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:.5rem 1.25rem 1rem}.menu.open{display:flex}.menu a{display:block;padding:.8rem 0;font-size:1.1rem}
+.gwrap{width:min(88%,380px);margin:1.5rem auto 2.5rem}.cap{min-height:0}
+.hero h1{font-size:clamp(2.8rem,13vw,5rem)}}
+@media(max-width:560px){.roles{position:static;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.4rem;pointer-events:auto}.role{position:static;translate:none}.gwrap{margin-bottom:1.5rem}}
+@media(max-width:520px){.blobs{grid-template-columns:1fr}.blob{aspect-ratio:auto;min-height:220px}.chart{padding-left:56px}.job::before{left:-42px}.spine{width:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header>
-  <nav class="wrap" aria-label="Main navigation">
-    <a class="logo" href="#top">Mohamed Moussa Bedir</a>
-    <ul class="menu" id="menu">
-      <li><a href="#numbers">Impact</a></li>
-      <li><a href="#journey">Journey</a></li>
-      <li><a href="#skills">Expertise</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#perspective">Perspective</a></li>
-      <li><a href="#learning">Learning</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <div class="nav-actions">
-      <button class="pill" id="theme" type="button" aria-label="Switch to light theme">Light</button>
-      <button class="pill burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    </div>
-  </nav>
-  <div class="prog" id="prog" aria-hidden="true"></div>
-</header>
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#top">Mohamed Moussa Bedir</a>
+<ul class="menu" id="menu"><li><a href="#numbers">Impact</a></li><li><a href="#journey">Journey</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#mindset">Mindset</a></li><li><a href="#learning">Learning</a></li><li><a href="#contact">Contact</a></li></ul>
+<button class="pill" id="theme" type="button" aria-label="Switch to light theme">Light</button>
+<button class="pill burger" aria-expanded="false" aria-controls="menu">Menu</button>
+</nav><div class="prog" id="prog" aria-hidden="true"></div></header>
 <main id="main">
-  <section class="hero" id="top">
-    <div class="wrap hg">
-      <div>
-        <span class="kicker">Biomedical engineering / Healthcare technology</span>
-        <h1><span>Medical</span><span class="out">technology,</span><span>made human.</span></h1>
-        <div class="cap" id="cap" aria-live="polite">
-          <b>Application Specialist</b>
-          <span>Installing, operating and supporting devices beside surgeons during procedures.</span>
-        </div>
-        <div class="cta">
-          <a class="btn f" href="#journey">Explore my work <span aria-hidden="true">↘</span></a>
-          <a class="btn" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
-        </div>
-        <p class="hint">Select a role around my portrait to explore a different side of my work.</p>
-      </div>
-      <div class="gwrap">
-        <div class="gantry" id="gantry">
-          <div class="portrait-fallback" aria-hidden="true">MM</div>
-          <svg class="ring" viewBox="-6 -6 112 112" aria-hidden="true">
-            <circle cx="50" cy="50" r="49"/><circle cx="50" cy="50" r="45"/>
-            <circle class="a" cx="50" cy="50" r="49" pathLength="300"/>
-            <circle class="b" cx="50" cy="50" r="45" pathLength="400" transform="rotate(150 50 50)"/>
-          </svg>
-          <img src="https://github.com/mohamed123vfvfwv/portfolio/raw/mohamed123vfvfwv-patch-1/kk.jpg" alt="Portrait of Mohamed Moussa Bedir" width="330" height="330" onerror="this.hidden=true">
-        </div>
-        <div class="roles" role="group" aria-label="Explore professional roles">
-          <button class="role r1" type="button" data-r="in" aria-pressed="true">In-theatre</button>
-          <button class="role r2" type="button" data-r="cu" aria-pressed="false">Customer engagement</button>
-          <button class="role r3" type="button" data-r="ma" aria-pressed="false">Maintenance</button>
-        </div>
-      </div>
-    </div>
-    <div class="mon" aria-hidden="true">
-      <svg viewBox="0 0 2400 112" id="wave">
-        <defs>
-          <pattern id="wave-pattern" width="300" height="112" patternUnits="userSpaceOnUse">
-            <path id="wp" d="M0 70H90l10-8 10 8h30l8 8 10-62 10 96 8-42h34l12-14 18 14h60"/>
-          </pattern>
-        </defs>
-        <rect width="2400" height="112" fill="url(#wave-pattern)"/>
-      </svg>
-    </div>
-  </section>
+<section class="hero" id="top">
+<div class="wrap hg">
+<div>
+<h1><span>Medical</span><span class="out">technology,</span><span>made human.</span></h1>
+<div class="cap" id="cap" aria-live="polite"></div>
+<div class="cta"><a class="btn f" href="#journey">Explore my work</a><a class="btn" href="#contact">Let's connect</a></div>
+<p class="hint">Tap a role around my photo.</p>
+</div>
+<div class="gwrap"><div class="gantry" id="gantry">
+<svg class="ring" viewBox="-6 -6 112 112" aria-hidden="true"><circle cx="50" cy="50" r="49"/><circle cx="50" cy="50" r="45"/><circle class="a" cx="50" cy="50" r="49" pathLength="300"/><circle class="b" cx="50" cy="50" r="45" pathLength="400" transform="rotate(150 50 50)"/></svg>
+<img src="https://github.com/mohamed123vfvfwv/portfolio/raw/mohamed123vfvfwv-patch-1/kk.jpg" alt="Portrait of Mohamed Moussa Bedir" width="330" height="330" onerror="this.hidden=true">
+</div>
+<div class="roles" role="group" aria-label="My roles">
+<button class="role r1" type="button" data-r="in" aria-pressed="true">In-theatre</button>
+<button class="role r2" type="button" data-r="cu" aria-pressed="false">Customer engagement</button>
+<button class="role r3" type="button" data-r="ma" aria-pressed="false">Maintenance</button>
+</div></div>
+</div>
+<div class="mon" aria-hidden="true"><svg viewBox="0 0 2400 140" id="wave"><path id="wp" d=""/></svg></div>
+</section>
 
-  <section id="numbers">
-    <div class="wrap">
-      <div class="impact-head rv">
-        <div><span class="kicker">Impact at a glance</span><h2>The short version.</h2></div>
-        <p>Experience across clinical environments, medical technology and customer-facing roles.</p>
-      </div>
-      <div class="nums rv">
-        <div class="num"><small>01 / EXPERIENCE</small><b data-n="120" data-s="+">120+</b><span>procedures supported</span></div>
-        <div class="num"><small>02 / JOURNEY</small><b data-n="7">7</b><span>roles and internships across hospitals, industry and sales</span></div>
-        <div class="num"><small>03 / LANGUAGE</small><b data-n="2">2</b><span>languages: Arabic and English</span></div>
-      </div>
-    </div>
-  </section>
+<section id="numbers"><div class="wrap">
+<h2 class="rv">The short version.</h2>
+<div class="nums rv">
+<div class="num"><b data-n="120" data-s="+">120+</b><span>open and closed procedures supported</span></div>
+<div class="num"><b data-n="7">7</b><span>roles and internships in hospitals, industry and sales</span></div>
+<div class="num"><b data-n="2">2</b><span>languages: Arabic and English</span></div>
+</div></div></section>
 
-  <section id="journey" class="alt">
-    <div class="wrap">
-      <span class="kicker">Professional experience</span>
-      <h2 class="rv">Scroll my<br><span class="out">heartbeat.</span></h2>
-      <p class="section-intro rv">A path through clinical engineering, medical equipment service, healthcare sales and application support.</p>
-      <div class="chart" id="chart">
-        <svg class="spine" id="spine" aria-hidden="true"><path class="g" id="sg"/><path id="sp"/></svg>
-        <article class="job">
-          <h3>Application Specialist</h3>
-          <p class="m">Atrees International · Dubai and Abu Dhabi · Jun 2025 – Aug 2026</p>
-          <p>Installed and operated cryoablation, neurosurgical, orthopedic and pain devices in hospitals including Cleveland Clinic, SKMC, Al Rahba and Burjeel. Supported 120+ procedures beside surgeons, anesthesiologists and pain specialists, trained clinical teams, ran service and represented the company at conferences.</p>
-          <ul class="tags"><li>Cryoablation</li><li>120+ procedures</li><li>Clinician training</li></ul>
-        </article>
-        <article class="job">
-          <h3>Biomedical Sales Representative</h3>
-          <p class="m">Gulf Cryo · Northern Emirates · Jan – May 2025</p>
-          <p>Built client relationships, wrote proposals, ran presentations and tracked leads in Microsoft Dynamics 365 CRM.</p>
-          <ul class="tags"><li>Sales</li><li>CRM</li><li>Proposals</li></ul>
-        </article>
-        <article class="job">
-          <h3>Biomedical Engineer Intern</h3>
-          <p class="m">Ajman Specialty General Hospital · Nov – Dec 2024</p>
-          <p>Supported JCI accreditation with maintenance and documentation, repaired ultrasound, physiotherapy and radiology devices, and handled recalls in line with FDA and MOH guidelines.</p>
-          <ul class="tags"><li>JCI</li><li>Maintenance</li><li>Recalls</li></ul>
-        </article>
-        <article class="job">
-          <h3>Service Engineer Intern</h3>
-          <p class="m">Siemens Healthineers · Egypt · Jan – Feb 2024</p>
-          <p>Maintained and calibrated MRI and CT scanners, and helped cut downtime through troubleshooting.</p>
-          <ul class="tags"><li>MRI</li><li>CT</li><li>Calibration</li></ul>
-        </article>
-        <article class="job">
-          <h3>Clinical Engineer Intern</h3>
-          <p class="m">EHS · Sep 2023</p>
-          <p>Worked on equipment reliability and safety in patient care, linking engineers and clinicians.</p>
-          <ul class="tags"><li>Safety</li><li>Workflow</li></ul>
-        </article>
-        <article class="job">
-          <h3>Biomedical Technician Intern</h3>
-          <p class="m">MAVEC Company · Jul 2022</p>
-          <p>Diagnosed faults in medical devices and helped repair or replace failing components.</p>
-          <ul class="tags"><li>Diagnostics</li><li>Repair</li></ul>
-        </article>
-        <article class="job">
-          <h3>Biomedical Engineer Intern</h3>
-          <p class="m">MPCS · Sep 2021</p>
-          <p>Planned medical equipment placement for healthcare facilities with regulatory standards in mind.</p>
-          <ul class="tags"><li>Planning</li><li>Compliance</li></ul>
-        </article>
-      </div>
-    </div>
-  </section>
+<section id="journey" class="alt"><div class="wrap">
+<h2 class="rv">Scroll my<br><span class="out">heartbeat.</span></h2>
+<div class="chart" id="chart">
+<svg class="spine" id="spine" aria-hidden="true"><path class="g" id="sg"/><path id="sp"/></svg>
+<article class="job"><h3>Application Specialist</h3><p class="m">Atrees International, Dubai and Abu Dhabi, Jun 2025 – Aug 2026</p><p>Installed and operated cryoablation, neurosurgical, orthopedic and pain devices in hospitals including Cleveland Clinic, SKMC, Al Rahba and Burjeel. Supported 120+ procedures beside surgeons, anesthesiologists and pain specialists, trained clinical teams, ran service and represented the company at conferences.</p><ul class="tags"><li>Cryoablation</li><li>120+ procedures</li><li>Clinician training</li></ul></article>
+<article class="job"><h3>Biomedical Sales Representative</h3><p class="m">Gulf Cryo, Northern Emirates, Jan – May 2025</p><p>Built client relationships, wrote proposals, ran presentations and tracked leads in Microsoft Dynamics 365 CRM.</p><ul class="tags"><li>Sales</li><li>CRM</li><li>Proposals</li></ul></article>
+<article class="job"><h3>Biomedical Engineer Intern</h3><p class="m">Ajman Specialty General Hospital, Nov – Dec 2024</p><p>Supported JCI accreditation with maintenance and documentation, repaired ultrasound, physiotherapy and radiology devices, and handled recalls in line with FDA and MOH guidelines.</p><ul class="tags"><li>JCI</li><li>Maintenance</li><li>Recalls</li></ul></article>
+<article class="job"><h3>Service Engineer Intern</h3><p class="m">Siemens Healthineers, Egypt, Jan – Feb 2024</p><p>Maintained and calibrated MRI and CT scanners, and helped cut downtime through troubleshooting.</p><ul class="tags"><li>MRI</li><li>CT</li><li>Calibration</li></ul></article>
+<article class="job"><h3>Clinical Engineer Intern</h3><p class="m">EHS, Sep 2023</p><p>Worked on equipment reliability and safety in patient care, linking engineers and clinicians.</p><ul class="tags"><li>Safety</li><li>Workflow</li></ul></article>
+<article class="job"><h3>Biomedical Technician Intern</h3><p class="m">MAVEC Company, Jul 2022</p><p>Diagnosed faults in medical devices and helped repair or replace failing components.</p><ul class="tags"><li>Diagnostics</li><li>Repair</li></ul></article>
+<article class="job"><h3>Biomedical Engineer Intern</h3><p class="m">MPCS, Sep 2021</p><p>Planned medical equipment placement for healthcare facilities with regulatory standards in mind.</p><ul class="tags"><li>Planning</li><li>Compliance</li></ul></article>
+</div></div></section>
 
-  <section id="skills">
-    <div class="wrap">
-      <span class="kicker">Capabilities</span>
-      <h2 class="rv">What I bring.</h2>
-      <p class="section-intro rv">A mix of technical, clinical and communication experience built around the realities of healthcare technology.</p>
-      <div class="blobs">
-        <article class="blob rv">
-          <div><span class="index">01 / CLINICAL</span>
-            <svg class="glyph" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 34h12l6-17 10 31 7-14h13"/><circle cx="32" cy="32" r="28"/></svg>
-            <h3>In the room</h3>
-          </div>
-          <ul><li>In-theatre support</li><li>Device installation</li><li>Clinician training</li><li>Product demos</li></ul>
-        </article>
-        <article class="blob rv">
-          <div><span class="index">02 / TECHNICAL</span>
-            <svg class="glyph" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="10" width="40" height="44" rx="5"/><path d="M20 22h24M20 32h12M20 42h24M39 29l5 5-5 5"/></svg>
-            <h3>Behind the device</h3>
-          </div>
-          <ul><li>Preventive maintenance</li><li>Troubleshooting</li><li>Calibration</li><li>Recalls and compliance</li></ul>
-        </article>
-        <article class="blob rv">
-          <div><span class="index">03 / COMMERCIAL</span>
-            <svg class="glyph" viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="22" r="9"/><circle cx="44" cy="25" r="7"/><path d="M7 52c1-10 7-15 17-15s16 5 17 15M39 40c9-2 16 3 18 11"/></svg>
-            <h3>Across the table</h3>
-          </div>
-          <ul><li>Client relationships</li><li>Proposals</li><li>Dynamics 365 CRM</li><li>Conferences</li></ul>
-        </article>
-        <article class="blob rv">
-          <div><span class="index">04 / DEVELOPMENT</span>
-            <svg class="glyph" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="11" width="48" height="34" rx="4"/><path d="M20 54h24M32 45v9M22 23l-6 6 6 6M42 23l6 6-6 6M36 21l-8 16"/></svg>
-            <h3>Building</h3>
-          </div>
-          <ul><li>Embedded systems</li><li>App development</li><li>Project management</li><li>Team leadership</li></ul>
-        </article>
-      </div>
-    </div>
-  </section>
+<section id="skills"><div class="wrap">
+<h2 class="rv">What I bring.</h2>
+<div class="blobs">
+<div class="blob"><h3>In the room</h3><ul><li>In-theatre support</li><li>Device installation</li><li>Clinician training</li><li>Product demos</li></ul></div>
+<div class="blob"><h3>Behind the device</h3><ul><li>Preventive maintenance</li><li>Troubleshooting</li><li>Calibration</li><li>Recalls and compliance</li></ul></div>
+<div class="blob"><h3>Across the table</h3><ul><li>Client relationships</li><li>Proposals</li><li>Dynamics 365 CRM</li><li>Conferences</li></ul></div>
+<div class="blob"><h3>Building</h3><ul><li>Embedded systems</li><li>App development</li><li>Project management</li><li>Team leadership</li></ul></div>
+</div></div></section>
 
-  <section id="projects" class="alt">
-    <div class="wrap">
-      <span class="kicker">Selected university projects</span>
-      <h2 class="rv">Ideas into<br><span class="out">solutions.</span></h2>
-      <p class="section-intro rv">Two projects that show how I approach healthcare challenges through engineering design and digital thinking.</p>
-      <div class="project-grid">
-        <article class="project-card rv">
-          <div class="project-top"><span>01 / Assistive technology</span><span>2023—24</span></div>
-          <div class="project-art" aria-label="Concept illustration of a sensor-integrated walker">
-            <span class="art-label lab-a">DISTANCE</span><span class="art-label lab-b">SPEED</span><span class="art-label lab-c">WEIGHT</span>
-            <svg viewBox="0 0 340 180" role="img" aria-label="Illustration of a walker frame with three sensor indicators">
-              <path d="M95 145V48h150v97M95 48l-12-24M245 48l12-24M78 24h17M245 24h17"/>
-              <path d="M110 48v97M230 48v97M95 145h15M230 145h15"/>
-              <path class="hot" d="M170 63v18m-10-9h20M170 81l-9 20h18z"/>
-              <circle class="fill-ice" cx="115" cy="48" r="6"/><circle class="sun" cx="225" cy="48" r="6"/><circle class="hot" cx="170" cy="123" r="6"/>
-              <path d="M95 145l-7 12m157-12 7 12"/>
-            </svg>
-          </div>
-          <h3>Smart Medical Walker</h3>
-          <p class="project-summary">A sensor-integrated walker concept designed to support elderly and disabled users through mobility-related measurements.</p>
-          <div class="case-list">
-            <div class="case-row"><b>Project focus</b><span>Mobility support using distance, speed and weight sensors.</span></div>
-            <div class="case-row"><b>My role</b><span>Designer and clinical engineering researcher.</span></div>
-            <div class="case-row"><b>Period</b><span>September 2023 – January 2024.</span></div>
-          </div>
-          <div class="project-foot"><span>Concept illustration · Not a product photograph</span><span class="grade">Grade: Excellent</span></div>
-        </article>
-        <article class="project-card rv">
-          <div class="project-top"><span>02 / Digital health</span><span>2024</span></div>
-          <div class="project-art" aria-label="Concept illustration of a rehabilitation progress application">
-            <span class="art-label lab-a">PATIENT VIEW</span><span class="art-label lab-b">PROGRESS</span>
-            <svg viewBox="0 0 340 180" role="img" aria-label="Illustration of a mobile progress dashboard">
-              <rect x="104" y="8" width="132" height="164" rx="17"/>
-              <path d="M150 20h40M117 39h106"/>
-              <rect x="119" y="51" width="102" height="34" rx="6" class="fill-ice"/>
-              <path d="M128 72l15-9 13 5 15-12 14 8 21-10" class="hot"/>
-              <path d="M120 99h100M120 109h74M120 129h100M120 139h72"/>
-              <circle cx="128" cy="154" r="4" class="sun"/><circle cx="148" cy="154" r="4"/><circle cx="168" cy="154" r="4"/>
-            </svg>
-          </div>
-          <h3>Gradus</h3>
-          <p class="project-summary">An application designed to let rehabilitation patients view their own progress throughout the rehabilitation process.</p>
-          <div class="case-list">
-            <div class="case-row"><b>Project focus</b><span>Making rehabilitation progress visible to patients.</span></div>
-            <div class="case-row"><b>My role</b><span>Team leader and developer.</span></div>
-            <div class="case-row"><b>Period</b><span>March – July 2024.</span></div>
-          </div>
-          <div class="project-foot"><span>Concept illustration · Not an app screenshot</span><span class="grade">Grade: Excellent</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
+<section id="projects" class="alt"><div class="wrap">
+<h2 class="rv">Two things I built.</h2>
+<div class="pj">
+<article class="pc rv"><svg class="walk" viewBox="0 0 100 100" aria-hidden="true"><path d="M20 90V40h60v50M20 40l-6-14M80 40l6-14M10 26h8M82 26h8"/><circle class="s" cx="50" cy="62" r="8"/></svg><h3>Smart Medical Walker</h3><p>A walker with distance, speed and weight sensors, designed for elderly and disabled users.</p><p class="rl">Designer and clinical engineering researcher. Sep 2023 – Jan 2024. Grade: Excellent.</p></article>
+<article class="pc rv"><div class="art" aria-hidden="true"><i style="--h:35%"></i><i style="--h:55%"></i><i style="--h:50%"></i><i style="--h:75%"></i><i style="--h:90%"></i></div><h3>Gradus</h3><p>An app that lets rehabilitation patients see their own progress.</p><p class="rl">Team leader and developer. Mar – Jul 2024. Grade: Excellent.</p></article>
+</div></div></section>
 
-  <section id="mindset">
-    <div class="wrap">
-      <span class="kicker">How I think</span>
-      <h2 class="rv">How I work.</h2>
-      <div class="big rv">
-        <div class="big-word" style="--c:var(--ice)">Understand<small>Know how the device works, what it is designed to do and where it can fail.</small></div>
-        <div class="big-word" style="--c:var(--sun)">Listen<small>Surgeons, nurses, engineers and patients each bring a different perspective.</small></div>
-        <div class="big-word" style="--c:var(--co)">Translate<small>Turn technical detail into clear, useful information and value.</small></div>
-      </div>
-    </div>
-  </section>
+<section id="mindset"><div class="wrap">
+<h2 class="rv">How I work.</h2>
+<div class="big">
+<div tabindex="0" style="--c:var(--ice)">Understand<small>Know how the device works and where it can fail.</small></div>
+<div tabindex="0" style="--c:var(--sun)">Listen<small>Surgeons, nurses and engineers each need something different.</small></div>
+<div tabindex="0" style="--c:var(--co)">Translate<small>Turn technical detail into clear value.</small></div>
+</div></div></section>
 
-  <section id="perspective" class="bridge">
-    <div class="wrap bridge-wrap">
-      <span class="kicker">My professional perspective</span>
-      <h2 class="bridge-title rv">ENGINEERING<br>MEETS <em>COMMUNICATION.</em></h2>
-      <p class="bridge-intro rv">I believe medical technology creates its greatest value when technical understanding meets the realities of clinical work. My approach is to understand the product, listen to the people who use it, and communicate why it matters.</p>
-      <div class="bridge-steps">
-        <article class="bridge-step rv">
-          <span class="n">01</span>
-          <h3>Understand the technology.</h3>
-          <p>Build a clear picture of how a medical device works, what it does and what matters for safe, effective use.</p>
-        </article>
-        <article class="bridge-step rv">
-          <span class="n">02</span>
-          <h3>Listen to the clinical context.</h3>
-          <p>Recognize that clinicians and healthcare teams have practical needs that go beyond a product specification.</p>
-        </article>
-        <article class="bridge-step rv">
-          <span class="n">03</span>
-          <h3>Communicate the value.</h3>
-          <p>Translate technical information into clear explanations, relevant demonstrations and meaningful benefits.</p>
-        </article>
-      </div>
-      <p class="bridge-note rv">The intersection I aim to bring to healthcare technology: engineering credibility, clinical awareness and clear communication.</p>
-    </div>
-  </section>
+<section id="learning" class="alt"><div class="wrap">
+<h2 class="rv">Always learning.</h2>
+<div class="deg rv"><b>B.Eng. Biomedical Engineering</b>MUST University, Egypt, 2019 – 2024. Grade: B (Very Good)</div>
+<div class="cols">
+<div class="rv"><h3>Courses</h3><div class="cloud"><span>Biomedical Service Engineer: KSU Medical City</span><span>Decontamination and sterilization: WHO</span><span>Discover and upgrade your skills: Microsoft</span><span>Being unique in your career: Microsoft</span><span>Work environment keys: Microsoft</span><span>Marketing and sales: Microsoft</span></div></div>
+<div class="rv"><h3>Beyond class</h3><div class="cloud"><span>PR, Biomedical Engineering Society (2021)</span><span>PR, MUNITOR MUST (2020)</span><span>UAE resident, Egyptian national</span><span>Arabic: mother tongue</span><span>English: advanced</span><span>Valid driving license</span></div></div>
+</div></div></section>
 
-  <section id="learning" class="alt">
-    <div class="wrap">
-      <span class="kicker">Education and development</span>
-      <h2 class="rv">Always learning.</h2>
-      <div class="deg rv"><b>B.Eng. Biomedical Engineering</b><span>MUST University, Egypt · 2019 – 2024 · Grade: B (Very Good)</span></div>
-      <div class="cols">
-        <div class="rv">
-          <h3>Courses</h3>
-          <div class="cloud">
-            <span>Biomedical Service Engineer: KSU Medical City</span>
-            <span>Decontamination and sterilization: WHO</span>
-            <span>Discover and upgrade your skills: Microsoft</span>
-            <span>Being unique in your career: Microsoft</span>
-            <span>Work environment keys: Microsoft</span>
-            <span>Marketing and sales: Microsoft</span>
-          </div>
-        </div>
-        <div class="rv">
-          <h3>Beyond class</h3>
-          <div class="cloud">
-            <span>PR, Biomedical Engineering Society (2021)</span>
-            <span>PR, MUNITOR MUST (2020)</span>
-            <span>UAE resident, Egyptian national</span>
-            <span>Arabic: mother tongue</span>
-            <span>English: advanced</span>
-            <span>Valid driving license</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="ct">
-    <div class="wrap rv">
-      <span class="kicker">Start a conversation</span>
-      <h2>Let's build something that helps patients.</h2>
-      <p class="contact-line">Interested in medical technology, clinical applications, biomedical engineering or healthcare innovation? Let's connect.</p>
-      <div class="icons">
-        <a class="ib e" href="mailto:mohamedmoussa11710@gmail.com" aria-label="Send me an email">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span>
-        </a>
-        <a class="ib p" href="tel:+971529184243" aria-label="Call me">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span>
-        </a>
-        <a class="ib l" href="https://www.linkedin.com/in/mohamed-moussa-bedir/" target="_blank" rel="noopener noreferrer" aria-label="Open my LinkedIn profile">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></svg><span>LinkedIn</span>
-        </a>
-      </div>
-      <p class="muted">References available upon request.</p>
-    </div>
-  </section>
+<section id="contact" class="ct"><div class="wrap rv">
+<h2>Let's build something that helps patients.</h2>
+<div class="icons">
+<a class="ib e" href="mailto:mohamedmoussa11710@gmail.com" aria-label="Send me an email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span></a>
+<a class="ib p" href="tel:+971529184243" aria-label="Call me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span></a>
+<a class="ib l" id="li" href="#" hidden aria-label="Open my LinkedIn profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></svg><span>LinkedIn</span></a>
+</div>
+<p style="color:var(--mu)">References available upon request.</p>
+</div></section>
 </main>
-<button class="totop" id="totop" type="button" aria-label="Back to top">↑</button>
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
 <footer>© <span id="yr">2026</span> Mohamed Moussa Bedir</footer>
 <script>
-(() => {
-  const $ = (selector, context = document) => context.querySelector(selector);
-  const $$ = (selector, context = document) => [...context.querySelectorAll(selector)];
-  const root = document.documentElement;
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  root.classList.add("js");
-
-  // Footer year
-  $("#yr").textContent = new Date().getFullYear();
-
-  // Theme switcher: remember preference when browser storage is available.
-  const themeButton = $("#theme");
-  const themeMeta = $('meta[name="theme-color"]');
-  function setTheme(theme) {
-    root.dataset.theme = theme;
-    themeButton.textContent = theme === "dark" ? "Light" : "Dark";
-    themeButton.setAttribute("aria-label", `Switch to ${theme === "dark" ? "light" : "dark"} theme`);
-    themeMeta?.setAttribute("content", theme === "dark" ? "#0a1316" : "#f1eee6");
-    try { localStorage.setItem("theme", theme); } catch (_) { /* Storage may be unavailable. */ }
-  }
-  let savedTheme = null;
-  try { savedTheme = localStorage.getItem("theme"); } catch (_) { /* Use system preference. */ }
-  setTheme(savedTheme || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
-  themeButton.addEventListener("click", () => setTheme(root.dataset.theme === "dark" ? "light" : "dark"));
-
-  // Responsive navigation
-  const burger = $("#burger");
-  const menu = $("#menu");
-  function closeMenu() {
-    menu.classList.remove("open");
-    burger.setAttribute("aria-expanded", "false");
-  }
-  burger.addEventListener("click", () => {
-    const isOpen = burger.getAttribute("aria-expanded") === "true";
-    burger.setAttribute("aria-expanded", String(!isOpen));
-    menu.classList.toggle("open", !isOpen);
-  });
-  $$("#menu a").forEach(link => link.addEventListener("click", closeMenu));
-  document.addEventListener("keydown", event => { if (event.key === "Escape") closeMenu(); });
-  document.addEventListener("click", event => {
-    if (!menu.contains(event.target) && !burger.contains(event.target)) closeMenu();
-  });
-
-  // Manual role selector: no automatic rotation, so visitors can read at their own pace.
-  const roleData = {
-    in: {
-      color: "#7fe0c8",
-      title: "Application Specialist",
-      description: "Installing, operating and supporting devices beside surgeons during procedures.",
-      wave: [[0,0],[90,0],[100,-8],[110,0],[140,0],[148,8],[158,-62],[168,34],[176,0],[210,0],[222,-14],[240,0],[300,0]]
-    },
-    cu: {
-      color: "#ffd166",
-      title: "Product and customer engagement",
-      description: "Training clinicians, running demonstrations and building relationships with hospital teams.",
-      wave: Array.from({length:31}, (_, i) => [i * 10, Math.round(Math.sin(i / 30 * Math.PI * 4) * 26 + Math.sin(i / 30 * Math.PI * 12) * 8)])
-    },
-    ma: {
-      color: "#ff7a59",
-      title: "Biomedical service",
-      description: "Preventive maintenance, calibration, troubleshooting and compliance documentation.",
-      wave: [[0,0],[60,0],[60,-38],[120,-38],[120,0],[180,0],[180,38],[240,38],[240,0],[300,0]]
-    }
-  };
-  const roleButtons = $$(".role");
-  const capTitle = $("#cap b");
-  const capDescription = $("#cap span");
-  const wavePath = $("#wp");
-  function setRole(key) {
-    const role = roleData[key];
-    if (!role) return;
-    roleButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.r === key)));
-    root.style.setProperty("--rc", role.color);
-    capTitle.textContent = role.title;
-    capDescription.textContent = role.description;
-    let path = "";
-    role.wave.forEach(([x, y]) => {
-      path += `${path ? "L" : "M"}${x} ${70 + y} `;
-    });
-    wavePath.setAttribute("d", path.trim());
-  }
-  roleButtons.forEach(button => button.addEventListener("click", () => setRole(button.dataset.r)));
-  setRole("in");
-
-  // Subtle pointer movement on devices that have a precise pointer.
-  const portraitWrap = $(".gwrap");
-  if (!reducedMotion && window.matchMedia("(pointer:fine)").matches) {
-    let queued = false;
-    let x = 0, y = 0;
-    window.addEventListener("pointermove", event => {
-      x = (event.clientX / window.innerWidth - .5) * 9;
-      y = (event.clientY / window.innerHeight - .5) * 9;
-      if (!queued) {
-        queued = true;
-        requestAnimationFrame(() => {
-          portraitWrap.style.transform = `translate(${x}px, ${y}px)`;
-          queued = false;
-        });
-      }
-    }, { passive: true });
-  }
-
-  // Draw the career spine relative to the actual positions of the experience cards.
-  const chart = $("#chart");
-  const jobs = $$(".job", chart);
-  const spine = $("#spine");
-  const spinePath = $("#sp");
-  const spineGuide = $("#sg");
-  let spineLength = 1;
-  let jobCenters = [];
-  function buildSpine() {
-    const chartRect = chart.getBoundingClientRect();
-    const chartHeight = chart.scrollHeight;
-    spine.setAttribute("viewBox", `0 0 60 ${chartHeight}`);
-    spine.style.height = `${chartHeight}px`;
-    jobCenters = jobs.map(job => job.getBoundingClientRect().top - chartRect.top + 28);
-    let path = "M30 0";
-    jobCenters.forEach(y => {
-      path += ` L30 ${Math.max(0, y - 13)} L44 ${y} L16 ${y + 10} L30 ${y + 23}`;
-    });
-    path += ` L30 ${chartHeight}`;
-    spinePath.setAttribute("d", path);
-    spineGuide.setAttribute("d", path);
-    spineLength = spinePath.getTotalLength() || 1;
-    spinePath.style.strokeDasharray = spineLength;
-    updateSpine();
-  }
-  function updateSpine() {
-    const rect = chart.getBoundingClientRect();
-    const scanLine = window.innerHeight * .72 - rect.top;
-    const progress = reducedMotion ? 1 : Math.min(1, Math.max(0, scanLine / Math.max(1, rect.height)));
-    spinePath.style.strokeDashoffset = spineLength * (1 - progress);
-    jobs.forEach((job, index) => job.classList.toggle("on", jobCenters[index] <= scanLine));
-  }
-
-  // Scroll progress and back-to-top control
-  const progressBar = $("#prog");
-  const topButton = $("#totop");
-  function onScroll() {
-    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-    progressBar.style.transform = `scaleX(${maxScroll > 0 ? window.scrollY / maxScroll : 0})`;
-    topButton.classList.toggle("show", window.scrollY > 600);
-    updateSpine();
-  }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  window.addEventListener("resize", buildSpine);
-  topButton.addEventListener("click", () => window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" }));
-  buildSpine();
-  onScroll();
-  window.addEventListener("load", buildSpine, { once: true });
-  if (document.fonts?.ready) document.fonts.ready.then(buildSpine);
-
-  // Scroll reveals and count-up metrics. Content remains visible if JS or observers are unavailable.
-  const revealItems = $$(".rv");
-  if ("IntersectionObserver" in window && !reducedMotion) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("in");
-        $$('[data-n]', entry.target).forEach(countUp);
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: .12 });
-    revealItems.forEach(item => observer.observe(item));
-  } else {
-    revealItems.forEach(item => item.classList.add("in"));
-  }
-  function countUp(element) {
-    const target = Number(element.dataset.n);
-    const suffix = element.dataset.s || "";
-    if (!Number.isFinite(target)) return;
-    if (reducedMotion || target < 3) { element.textContent = `${target}${suffix}`; return; }
-    let start = null;
-    const duration = 1100;
-    function frame(timestamp) {
-      start ??= timestamp;
-      const progress = Math.min(1, (timestamp - start) / duration);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      element.textContent = `${Math.round(target * eased)}${suffix}`;
-      if (progress < 1) requestAnimationFrame(frame);
-    }
-    requestAnimationFrame(frame);
-  }
+const LINKS={linkedin:"https://www.linkedin.com/in/mohamed-moussa-bedir/"};
+(()=>{
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches,root=document.documentElement;
+$("#yr").textContent=new Date().getFullYear();
+const li=$("#li");if(LINKS.linkedin){li.href=LINKS.linkedin;li.target="_blank";li.rel="noopener noreferrer";li.hidden=false}
+// theme
+const th=$("#theme");
+function setTheme(t){root.dataset.theme=t;th.textContent=t==="dark"?"Light":"Dark";th.setAttribute("aria-label","Switch to "+(t==="dark"?"light":"dark")+" theme");try{localStorage.setItem("theme",t)}catch{}}
+let saved=null;try{saved=localStorage.getItem("theme")}catch{}
+setTheme(saved||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
+th.onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark");
+// menu
+const bg=$(".burger"),mn=$("#menu");
+bg.onclick=()=>bg.setAttribute("aria-expanded",mn.classList.toggle("open"));
+$$("#menu a").forEach(a=>a.onclick=()=>{mn.classList.remove("open");bg.setAttribute("aria-expanded","false")});
+// roles + waveform
+const P=(a,o)=>a.map(([x,y])=>[x+o,70+y]);
+const waves={
+in:[[0,0],[90,0],[100,-8],[110,0],[140,0],[148,8],[158,-62],[168,34],[176,0],[210,0],[222,-14],[240,0],[300,0]],
+cu:Array.from({length:31},(_,i)=>[i*10,Math.round(Math.sin(i/30*Math.PI*4)*26+Math.sin(i/30*Math.PI*12)*8)]),
+ma:[[0,0],[60,0],[60,-38],[120,-38],[120,0],[180,0],[180,38],[240,38],[240,0],[300,0]]};
+const roles={
+in:{c:"#7fe0c8",t:"Application Specialist",x:"Installing, operating and supporting devices beside surgeons during procedures."},
+cu:{c:"#ffd166",t:"Product specialist",x:"Training clinicians, running demonstrations and building lasting relationships with hospital teams."},
+ma:{c:"#ff7a59",t:"Field service engineer",x:"Preventive maintenance, calibration, troubleshooting and compliance documentation."}};
+function setRole(k){
+ $$(".role").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===k));
+ $(".hero").style.setProperty("--rc",roles[k].c);$(".ring .a").style.stroke=roles[k].c;$("#wp").style.stroke=roles[k].c;
+ $("#cap").innerHTML="<b></b><span></span>";$("#cap b").textContent=roles[k].t;$("#cap span").textContent=roles[k].x;
+ let d="";for(let o=0;o<2400;o+=300)P(waves[k],o).forEach(([x,y],i)=>d+=(d?"L":"M")+x+" "+y);
+ $("#wp").setAttribute("d",d)}
+$$(".role").forEach(b=>b.onclick=()=>setRole(b.dataset.r));
+setRole("in");
+let ri=0;const order=["in","cu","ma"];
+const auto=setInterval(()=>{ri=(ri+1)%3;setRole(order[ri])},5000);
+$$(".role").forEach(b=>b.addEventListener("click",()=>clearInterval(auto)));
+if(rm)clearInterval(auto);
+// pointer parallax
+const g=$(".gwrap");
+if(!rm&&matchMedia("(pointer:fine)").matches){let px=0,py=0,q=false;addEventListener("pointermove",e=>{px=(e.clientX/innerWidth-.5)*14;py=(e.clientY/innerHeight-.5)*14;if(!q){q=true;requestAnimationFrame(()=>{g.style.transform=`translate(${px}px,${py}px)`;q=false})}},{passive:true})}
+// scroll-drawn spine
+const chart=$("#chart"),jobs=$$(".job"),sp=$("#sp"),sg=$("#sg"),svg=$("#spine");let len=1,ys=[];
+function build(){
+ const H=chart.offsetHeight;svg.setAttribute("viewBox",`0 0 60 ${H}`);svg.style.height=H+"px";
+ let d="M30 0";ys=jobs.map(j=>j.offsetTop+28);
+ ys.forEach(y=>{d+=` L30 ${y-26} L46 ${y-12} L14 ${y+10} L30 ${y+26}`});d+=` L30 ${H}`;
+ sp.setAttribute("d",d);sg.setAttribute("d",d);len=sp.getTotalLength();sp.style.strokeDasharray=len;draw()}
+function draw(){
+ const r=chart.getBoundingClientRect(),p=rm?1:Math.min(1,Math.max(0,(innerHeight*.7-r.top)/r.height));
+ sp.style.strokeDashoffset=len*(1-p);
+ jobs.forEach((j,i)=>j.classList.toggle("on",ys[i]/r.height<=p+.01))}
+// progress + totop
+const pr=$("#prog"),tt=$("#totop");
+function onScroll(){const m=document.documentElement.scrollHeight-innerHeight;pr.style.transform=`scaleX(${m>0?scrollY/m:0})`;tt.style.display=scrollY>600?"block":"none";draw()}
+addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",build);
+tt.onclick=()=>scrollTo({top:0});
+build();onScroll();if(document.fonts)document.fonts.ready.then(build);addEventListener("load",build);
+// reveal + counters
+const count=el=>{const n=+el.dataset.n,s=el.dataset.s||"";if(rm||n<3){el.textContent=n+s;return}let t0=null;const f=t=>{t0??=t;const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-k,3)))+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+if("IntersectionObserver"in window&&!rm){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");$$("[data-n]",e.target).forEach(count);io.unobserve(e.target)}}),{threshold:.15});
+ $$(".rv").forEach(r=>io.observe(r))}
+else $$(".rv").forEach(r=>r.classList.add("in"));
 })();
 </script>
 </body>
