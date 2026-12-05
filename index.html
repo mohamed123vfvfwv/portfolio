@@ -24,7 +24,9 @@ a{color:inherit}
 section{padding:clamp(4rem,9vw,7.5rem) 0}
 h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:.98;letter-spacing:-.03em}
 h2{font-size:clamp(2.5rem,7vw,5.5rem);margin-bottom:2.5rem}
-.out{color:transparent;-webkit-text-stroke:2px var(--tx)}
+.out{color:color-mix(in srgb,var(--tx) 10%,transparent);-webkit-text-stroke:2px var(--tx);paint-order:stroke fill}
+[data-theme=dark] .out,[data-theme=dark] .big div{-webkit-text-stroke-width:2.5px}
+h2{color:var(--tx)}
 .skip{position:absolute;left:-999px;background:var(--sun);color:#000;padding:.5rem 1rem;z-index:99}.skip:focus{left:8px}
 header{position:fixed;inset:0 0 auto;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px)}
 nav{display:flex;justify-content:space-between;align-items:center;height:62px;gap:1rem}
@@ -47,10 +49,10 @@ nav{display:flex;justify-content:space-between;align-items:center;height:62px;ga
 .btn:hover{background:var(--ice);color:var(--ink);border-color:var(--ice);transform:rotate(-2deg) scale(1.04)}
 .btn.f{background:var(--ice);color:var(--ink);border-color:var(--ice)}
 .cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
-.gantry{position:relative;width:min(100%,440px);aspect-ratio:1;justify-self:center;transition:transform .2s}
+.gantry{position:relative;width:min(100%,440px);aspect-ratio:1;justify-self:center}
 .ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 50s linear infinite}
 .ring circle{fill:none;stroke:var(--line);stroke-width:1}
-.ring .a{stroke:var(--rc);stroke-width:5;stroke-linecap:round;stroke-dasharray:110 300;transition:stroke .5s}
+.ring .a{stroke:var(--rc);stroke-width:5;stroke-linecap:round;stroke-dasharray:110 300;}
 .ring .b{stroke:var(--co);stroke-width:4;stroke-linecap:round;stroke-dasharray:50 400}
 .gantry img{position:absolute;inset:13%;width:74%;height:74%;object-fit:cover;border-radius:50%}
 .role{position:absolute;border:0;border-radius:99px;padding:.5rem 1rem;font:600 .9rem var(--bd);cursor:pointer;background:var(--card);color:var(--tx);box-shadow:0 0 0 2px var(--line);transition:transform .25s,background .3s,box-shadow .3s}
@@ -60,7 +62,8 @@ nav{display:flex;justify-content:space-between;align-items:center;height:62px;ga
 @keyframes spin{to{transform:rotate(360deg)}}
 .mon{margin-top:2rem;height:140px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .mon svg{display:block;width:2400px;height:140px;animation:scrollx 3.6s linear infinite}
-.mon path{fill:none;stroke:var(--rc);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;transition:stroke .5s}
+.mon path{fill:none;stroke:var(--rc);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.ring,.mon svg{will-change:transform}
 @keyframes scrollx{to{transform:translateX(-300px)}}
 /* numbers */
 .nums{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center}
@@ -83,8 +86,10 @@ nav{display:flex;justify-content:space-between;align-items:center;height:62px;ga
 .job h3{font-size:clamp(1.4rem,3vw,2.1rem);margin-bottom:.2rem}
 .job .m{color:var(--ac);font-weight:600;font-size:.95rem;margin-bottom:.6rem}
 .job p{color:var(--mu);max-width:62ch}
-.job.top{background:var(--ice);color:var(--ink);border-color:var(--ice)}
-.job.top .m,.job.top p{color:var(--ink)}
+.job{transition:border-color .4s,transform .3s,background .5s,color .5s}
+.job.on{background:var(--jc);color:var(--ink);border-color:var(--jc)}
+.job.on .m,.job.on p{color:var(--ink)}
+.job:nth-of-type(7n+1){--jc:var(--ice)}.job:nth-of-type(7n+2){--jc:var(--sun)}.job:nth-of-type(7n+3){--jc:var(--co)}.job:nth-of-type(7n+4){--jc:var(--lil)}.job:nth-of-type(7n+5){--jc:var(--ice)}.job:nth-of-type(7n+6){--jc:var(--sun)}.job:nth-of-type(7n+7){--jc:var(--co)}
 .tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem;list-style:none;padding:0}
 .tags li{border:1px solid currentColor;border-radius:99px;padding:.15rem .75rem;font-size:.82rem}
 /* blobs */
@@ -107,7 +112,7 @@ nav{display:flex;justify-content:space-between;align-items:center;height:62px;ga
 .walk .s{stroke:var(--co);transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
 @keyframes ping{from{opacity:1}to{opacity:0;transform:scale(1.7)}}
 /* mindset */
-.big div{font:800 clamp(3rem,10vw,8.5rem)/1 var(--hd);color:transparent;-webkit-text-stroke:2px var(--tx);width:fit-content;transition:color .3s,-webkit-text-stroke-color .3s,transform .3s}
+.big div{font:800 clamp(3rem,10vw,8.5rem)/1 var(--hd);color:color-mix(in srgb,var(--tx) 10%,transparent);-webkit-text-stroke:2px var(--tx);width:fit-content;transition:color .3s,-webkit-text-stroke-color .3s,transform .3s}
 .big div:hover,.big div:focus{color:var(--c);-webkit-text-stroke-color:var(--c);transform:translateX(1.5rem)}
 .big small{display:block;font:400 1rem var(--bd);-webkit-text-stroke:0;color:var(--mu);max-width:42ch;margin:.2rem 0 1rem}
 /* learn */
@@ -178,7 +183,7 @@ footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.9rem}
 <h2 class="rv">Scroll my<br><span class="out">heartbeat.</span></h2>
 <div class="chart" id="chart">
 <svg class="spine" id="spine" aria-hidden="true"><path class="g" id="sg"/><path id="sp"/></svg>
-<article class="job top"><h3>Application Specialist</h3><p class="m">Atrees International, Dubai and Abu Dhabi, Jun 2025 – Aug 2026</p><p>Installed and operated cryoablation, neurosurgical, orthopedic and pain devices in hospitals including Cleveland Clinic, SKMC, Al Rahba and Burjeel. Supported 120+ procedures beside surgeons, anesthesiologists and pain specialists, trained clinical teams, ran service and represented the company at conferences.</p><ul class="tags"><li>Cryoablation</li><li>120+ procedures</li><li>Clinician training</li></ul></article>
+<article class="job"><h3>Application Specialist</h3><p class="m">Atrees International, Dubai and Abu Dhabi, Jun 2025 – Aug 2026</p><p>Installed and operated cryoablation, neurosurgical, orthopedic and pain devices in hospitals including Cleveland Clinic, SKMC, Al Rahba and Burjeel. Supported 120+ procedures beside surgeons, anesthesiologists and pain specialists, trained clinical teams, ran service and represented the company at conferences.</p><ul class="tags"><li>Cryoablation</li><li>120+ procedures</li><li>Clinician training</li></ul></article>
 <article class="job"><h3>Biomedical Sales Representative</h3><p class="m">Gulf Cryo, Northern Emirates, Jan – May 2025</p><p>Built client relationships, wrote proposals, ran presentations and tracked leads in Microsoft Dynamics 365 CRM.</p><ul class="tags"><li>Sales</li><li>CRM</li><li>Proposals</li></ul></article>
 <article class="job"><h3>Biomedical Engineer Intern</h3><p class="m">Ajman Specialty General Hospital, Nov – Dec 2024</p><p>Supported JCI accreditation with maintenance and documentation, repaired ultrasound, physiotherapy and radiology devices, and handled recalls in line with FDA and MOH guidelines.</p><ul class="tags"><li>JCI</li><li>Maintenance</li><li>Recalls</li></ul></article>
 <article class="job"><h3>Service Engineer Intern</h3><p class="m">Siemens Healthineers, Egypt, Jan – Feb 2024</p><p>Maintained and calibrated MRI and CT scanners, and helped cut downtime through troubleshooting.</p><ul class="tags"><li>MRI</li><li>CT</li><li>Calibration</li></ul></article>
@@ -255,12 +260,12 @@ in:[[0,0],[90,0],[100,-8],[110,0],[140,0],[148,8],[158,-62],[168,34],[176,0],[21
 cu:Array.from({length:31},(_,i)=>[i*10,Math.round(Math.sin(i/30*Math.PI*4)*26+Math.sin(i/30*Math.PI*12)*8)]),
 ma:[[0,0],[60,0],[60,-38],[120,-38],[120,0],[180,0],[180,38],[240,38],[240,0],[300,0]]};
 const roles={
-in:{c:"var(--ice)",t:"Application Specialist",x:"Installing, operating and supporting devices beside surgeons during procedures."},
-cu:{c:"var(--sun)",t:"Product specialist",x:"Training clinicians, running demonstrations and building lasting relationships with hospital teams."},
-ma:{c:"var(--co)",t:"Field service engineer",x:"Preventive maintenance, calibration, troubleshooting and compliance documentation."}};
+in:{c:"#7fe0c8",t:"Application Specialist",x:"Installing, operating and supporting devices beside surgeons during procedures."},
+cu:{c:"#ffd166",t:"Product specialist",x:"Training clinicians, running demonstrations and building lasting relationships with hospital teams."},
+ma:{c:"#ff7a59",t:"Field service engineer",x:"Preventive maintenance, calibration, troubleshooting and compliance documentation."}};
 function setRole(k){
  $$(".role").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===k));
- root.style.setProperty("--rc",roles[k].c);
+ $(".hero").style.setProperty("--rc",roles[k].c);$(".ring .a").style.stroke=roles[k].c;$("#wp").style.stroke=roles[k].c;
  $("#cap").innerHTML="<b></b><span></span>";$("#cap b").textContent=roles[k].t;$("#cap span").textContent=roles[k].x;
  let d="";for(let o=0;o<2400;o+=300)P(waves[k],o).forEach(([x,y],i)=>d+=(d?"L":"M")+x+" "+y);
  $("#wp").setAttribute("d",d)}
@@ -272,7 +277,7 @@ $$(".role").forEach(b=>b.addEventListener("click",()=>clearInterval(auto)));
 if(rm)clearInterval(auto);
 // pointer parallax
 const g=$("#gantry");
-if(!rm&&matchMedia("(pointer:fine)").matches)addEventListener("pointermove",e=>{g.style.transform=`translate(${(e.clientX/innerWidth-.5)*14}px,${(e.clientY/innerHeight-.5)*14}px)`},{passive:true});
+if(!rm&&matchMedia("(pointer:fine)").matches){let px=0,py=0,q=false;addEventListener("pointermove",e=>{px=(e.clientX/innerWidth-.5)*14;py=(e.clientY/innerHeight-.5)*14;if(!q){q=true;requestAnimationFrame(()=>{g.style.transform=`translate(${px}px,${py}px)`;q=false})}},{passive:true})}
 // scroll-drawn spine
 const chart=$("#chart"),jobs=$$(".job"),sp=$("#sp"),sg=$("#sg"),svg=$("#spine");let len=1,ys=[];
 function build(){
