@@ -307,6 +307,23 @@ button.art-label{font-family:inherit;color:var(--tx);cursor:pointer}
 @media(max-width:980px){.num{aspect-ratio:auto}}
 @media(prefers-reduced-motion:reduce){.scan,#net,#glow,.orbit{display:none}}
 </style>
+<style id="fx-fixes">
+/* ring and dots follow the selected role */
+.gantry .ring .b,.gantry .ring .a{stroke:var(--rc)}
+.gantry .orbit::before{background:var(--rc);box-shadow:0 0 18px var(--rc)}
+/* 01/02/03 labels inside the shapes */
+.num small{left:0;right:0;top:1.7rem;text-align:center}
+/* expertise: shapes that keep all text on colour */
+.blob{animation:none;border-radius:44px 14px 44px 14px}
+/* touch screens: motion without a mouse */
+@media(pointer:coarse){
+ .fx .gantry img{animation:bob 5s ease-in-out infinite}
+}
+@keyframes bob{50%{transform:translateY(-10px) scale(1.03)}}
+@media(max-width:560px){.chip{display:block;font-size:.62rem;padding:.2rem .45rem}}
+.big-word.lit{translate:.7rem 0}
+.big-word{transition:color .5s,-webkit-text-stroke-color .5s,translate .5s}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -857,7 +874,7 @@ button.art-label{font-family:inherit;color:var(--tx);cursor:pointer}
 
   /* Skill icons draw, philosophy words light, course stagger */
   $$(".blob .glyph *").forEach(e => e.setAttribute("pathLength", "1"));
-  watch($$(".big-word"), e => e.target.classList.toggle("lit", e.isIntersecting), { rootMargin: "-35% 0px -40%" });
+
   $$(".cloud").forEach(c => [...c.children].forEach((s, i) => s.style.setProperty("--i", i)));
 
   if (still) return;
@@ -909,6 +926,14 @@ button.art-label{font-family:inherit;color:var(--tx);cursor:pointer}
   hero.addEventListener("pointerleave", () => mx = my = -999);
   addEventListener("resize", size); size();
   watch([hero], e => { on = e.isIntersecting; if (on && !frame) draw(); });
+})();
+</script>
+<script id="fx-think">
+(() => {
+  const words = [...document.querySelectorAll(".big-word")];
+  const light = () => words.forEach(w => w.classList.toggle("lit", w.getBoundingClientRect().top < innerHeight * .72));
+  addEventListener("scroll", light, { passive: true });
+  light();
 })();
 </script>
 </body>
