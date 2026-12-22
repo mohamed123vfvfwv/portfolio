@@ -261,6 +261,52 @@ footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.88rem;border-
   .rv,.js .rv{opacity:1;transform:none}
 }
 </style>
+<style id="fx-css">
+/* ===== Enhancement layer: motion and interaction ===== */
+.fx .hero h1>span{animation:rise 1s cubic-bezier(.16,1,.3,1) backwards}
+.fx .hero h1>span:nth-child(2){animation-delay:.12s}.fx .hero h1>span:nth-child(3){animation-delay:.24s}
+.fx .hero :is(.kicker,.cap,.cta,.hint,.gwrap){animation:up .9s .4s cubic-bezier(.16,1,.3,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(.55em);clip-path:inset(0 0 100% 0)}to{clip-path:inset(-20% -10%)}}
+@keyframes up{from{opacity:0;translate:0 22px}}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.gantry img,.gantry .portrait-fallback{translate:var(--px,0) var(--py,0);transition:translate .3s}
+.gantry .ring{translate:calc(var(--px,0px)*-.6) calc(var(--py,0px)*-.6)}
+.orbit{position:absolute;inset:3%;border-radius:50%;animation:spin 14s linear infinite;pointer-events:none}
+.orbit::before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--sun);box-shadow:0 0 18px var(--sun);top:14%;left:14%}
+.orbit+.orbit{inset:10%;animation-duration:22s;animation-direction:reverse}.orbit+.orbit::before{background:var(--lil);box-shadow:0 0 18px var(--lil)}
+.chip{position:absolute;padding:.3rem .7rem;font-size:.72rem;font-weight:700;border:1px solid var(--line);border-left:3px solid var(--rc);border-radius:6px;background:color-mix(in srgb,var(--card) 82%,transparent);animation:float 6s ease-in-out infinite;pointer-events:none}
+@keyframes float{50%{transform:translateY(-10px)}}
+#glow{position:fixed;left:-220px;top:-220px;width:440px;height:440px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,color-mix(in srgb,var(--rc) 14%,transparent),transparent 68%)}
+.menu a[aria-current]{color:var(--tx);text-decoration:underline 2px var(--rc);text-underline-offset:8px}
+.fx .job.on .tags li{animation:up .5s backwards}.fx .job.on li:nth-child(2){animation-delay:.08s}.fx .job.on li:nth-child(3){animation-delay:.16s}
+.fx .blob .glyph *{stroke-dasharray:1;transition:stroke-dashoffset 1.4s ease}
+.fx .blob:not(.in) .glyph *{stroke-dashoffset:1}
+.fx .blob:hover .glyph{animation:float 2s ease-in-out infinite}
+button.art-label{font-family:inherit;color:var(--tx);cursor:pointer}
+.project-art .art-label[aria-pressed=true]{background:var(--ice);color:var(--ink)}
+.scan{position:absolute;left:0;right:0;height:46px;top:-46px;background:linear-gradient(transparent,color-mix(in srgb,var(--ice) 18%,transparent));border-bottom:1px solid var(--ice);animation:scan 4.5s linear infinite;pointer-events:none}
+@keyframes scan{to{top:100%}}
+.sig{opacity:0;transition:opacity .35s}.sig.show{opacity:1}
+.sig path{stroke-dasharray:8 8;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
+.draw{stroke-dasharray:1;animation:draw 3.5s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1}55%,100%{stroke-dashoffset:0}}
+.bar{transform-origin:119px 0;animation:bar 3.5s ease-in-out infinite alternate}
+@keyframes bar{from{transform:scaleX(.15)}}
+.project-art svg{transition:scale .4s}.project-art.zoom svg{scale:1.08}
+.big-word.lit{color:var(--c);-webkit-text-stroke-color:var(--c)}
+.fx .bridge-step{position:relative}
+.fx .bridge-step::before{content:"";position:absolute;top:-2px;left:0;height:3px;width:0;background:var(--ac);transition:width 1.2s .2s}
+.fx .bridge-step:nth-child(2)::before{transition-delay:.6s}.fx .bridge-step:nth-child(3)::before{transition-delay:1s}
+.fx .bridge-step.in::before{width:100%}
+.fx .rv.in .cloud span{animation:up .5s backwards;animation-delay:calc(var(--i)*70ms)}
+.ib{position:relative}.ib:hover::after{content:"";position:absolute;inset:0;border:2px solid var(--ac);border-radius:inherit;animation:ping 1s ease-out infinite}
+@keyframes ping{to{transform:scale(1.3);opacity:0}}
+@media(max-width:900px){.burger{display:inline-flex}.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;margin:0;padding:.55rem 1.25rem 1rem;background:var(--bg);border-bottom:1px solid var(--line)}.menu.open{display:flex}.menu a{display:block;padding:.6rem 0}}
+@media(max-width:560px){.chip{display:none}}
+@media(max-width:980px){.num{aspect-ratio:auto}}
+@media(prefers-reduced-motion:reduce){.scan,#net,#glow,.orbit{display:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -307,7 +353,7 @@ footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.88rem;border-
             <circle class="a" cx="50" cy="50" r="49" pathLength="300"/>
             <circle class="b" cx="50" cy="50" r="45" pathLength="400" transform="rotate(150 50 50)"/>
           </svg>
-          <img src="https://github.com/mohamed123vfvfwv/portfolio/raw/mohamed123vfvfwv-patch-1/kk.jpg" alt="Portrait of Mohamed Moussa Bedir" width="330" height="330" onerror="this.hidden=true">
+          <img src="kk.jpg" alt="Portrait of Mohamed Moussa Bedir" width="330" height="330" onerror="this.hidden=true">
         </div>
         <div class="roles" role="group" aria-label="Explore professional roles">
           <button class="role r1" type="button" data-r="in" aria-pressed="true">In-theatre</button>
@@ -762,6 +808,107 @@ footer{padding:2rem 0;color:var(--mu);text-align:center;font-size:.88rem;border-
     }
     requestAnimationFrame(frame);
   }
+})();
+</script>
+<script id="fx-js">
+(() => {
+  const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const make = (tag, cls, parent, text = "") => { const e = document.createElement(tag); e.className = cls; e.textContent = text; parent.append(e); return e; };
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fine = matchMedia("(pointer: fine)").matches;
+  document.documentElement.classList.add("fx");
+  const watch = (els, fn, opts) => { const o = new IntersectionObserver(es => es.forEach(fn), opts); els.forEach(e => o.observe(e)); };
+
+  /* Active section in navigation */
+  watch($$("main section[id]"), e => {
+    if (e.isIntersecting) $$("#menu a").forEach(a => a.hash === "#" + e.target.id ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+  }, { rootMargin: "-45% 0px -50%" });
+
+  /* Portrait orbits and factual labels */
+  const gantry = $("#gantry"), wrap = $(".gwrap");
+  make("i", "orbit", gantry); make("i", "orbit", gantry);
+  [["Cryoablation", "left:-4%;top:28%"], ["MRI and CT service", "right:-5%;top:38%"], ["120+ procedures", "left:-2%;top:62%"]].forEach(([t, pos], i) => {
+    const c = make("span", "chip", wrap, t); c.style.cssText = pos; c.style.animationDelay = -i * 2 + "s";
+  });
+
+  /* Project demonstrations (illustrative only) */
+  const [walker, gradus] = $$(".project-art");
+  const toggles = (art, pick) => {
+    const buttons = $$(".art-label", art).map(span => {
+      const b = document.createElement("button"); b.type = "button"; b.className = span.className; b.textContent = span.textContent; span.replaceWith(b); return b;
+    });
+    const select = i => { buttons.forEach((b, n) => b.setAttribute("aria-pressed", n === i)); pick(i); };
+    buttons.forEach((b, i) => b.addEventListener("click", () => select(i)));
+    select(0);
+  };
+  if (walker) {
+    make("i", "scan", walker);
+    const svg = $("svg", walker);
+    svg.insertAdjacentHTML("beforeend", '<g class="sig"><path d="M265 70q18 26 0 52M281 58q28 38 0 76M297 46q38 50 0 100"/></g><g class="sig"><path class="sun" d="M20 80h60M35 105h45M15 130h65"/></g><g class="sig"><path class="hot" d="M125 150v24m-7-8 7 8 7-8M215 150v24m-7-8 7 8 7-8"/></g>');
+    const signals = $$(".sig", svg);
+    toggles(walker, i => signals.forEach((g, n) => g.classList.toggle("show", n === i)));
+  }
+  if (gradus) {
+    const svg = $("svg", gradus), line = $("path.hot", svg);
+    line.setAttribute("pathLength", "1"); line.classList.add("draw");
+    svg.insertAdjacentHTML("beforeend", '<path class="bar sun" d="M119 104h82"/><path class="bar" d="M119 134h94" style="animation-delay:-1.5s"/>');
+    toggles(gradus, i => { gradus.classList.toggle("zoom", i === 1); line.classList.remove("draw"); line.getBoundingClientRect(); line.classList.add("draw"); });
+  }
+
+  /* Skill icons draw, philosophy words light, course stagger */
+  $$(".blob .glyph *").forEach(e => e.setAttribute("pathLength", "1"));
+  watch($$(".big-word"), e => e.target.classList.toggle("lit", e.isIntersecting), { rootMargin: "-35% 0px -40%" });
+  $$(".cloud").forEach(c => [...c.children].forEach((s, i) => s.style.setProperty("--i", i)));
+
+  if (still) return;
+
+  /* 3D tilt and magnetic buttons */
+  if (fine) {
+    const glow = make("div", "", document.body); glow.id = "glow";
+    addEventListener("pointermove", e => {
+      glow.style.translate = `${e.clientX}px ${e.clientY}px`;
+      gantry.style.setProperty("--px", (e.clientX / innerWidth - .5) * 18 + "px");
+      gantry.style.setProperty("--py", (e.clientY / innerHeight - .5) * 18 + "px");
+    }, { passive: true });
+    const react = (els, move) => els.forEach(el => {
+      el.addEventListener("pointermove", e => { const r = el.getBoundingClientRect(); move(el, (e.clientX - r.left) / r.width - .5, (e.clientY - r.top) / r.height - .5); });
+      el.addEventListener("pointerleave", () => { el.style.transform = el.style.translate = el.style.transition = ""; });
+    });
+    react($$(".blob,.project-card,.job"), (el, x, y) => {
+      const k = el.classList.contains("blob") ? 12 : 4;
+      el.style.transition = "transform .15s";
+      el.style.transform = `perspective(900px) rotateX(${-y * k}deg) rotateY(${x * k}deg)`;
+    });
+    react($$(".btn,.ib"), (el, x, y) => el.style.translate = `${x * 10}px ${y * 8}px`);
+  }
+
+  /* Scientific network behind the hero; pauses off screen */
+  const hero = $(".hero"), cv = make("canvas", "", hero), ctx = cv.getContext("2d");
+  cv.id = "net"; cv.setAttribute("aria-hidden", "true");
+  let w = 0, h = 0, dots = [], on = true, frame = 0, mx = -999, my = -999;
+  function size() {
+    const d = Math.min(devicePixelRatio || 1, 2); w = hero.clientWidth; h = hero.clientHeight;
+    cv.width = w * d; cv.height = h * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+    dots = Array.from({ length: Math.min(70, w / 18 | 0) }, () => ({ x: Math.random() * w, y: Math.random() * h, vx: Math.random() * .3 - .15, vy: Math.random() * .3 - .15 }));
+  }
+  function draw() {
+    frame = 0; if (!on) return;
+    const color = document.documentElement.style.getPropertyValue("--rc") || "#7fe0c8";
+    ctx.clearRect(0, 0, w, h); ctx.fillStyle = ctx.strokeStyle = color;
+    dots.forEach((a, i) => {
+      a.x = (a.x + a.vx + w) % w; a.y = (a.y + a.vy + h) % h;
+      ctx.globalAlpha = .5; ctx.beginPath(); ctx.arc(a.x, a.y, 1.6, 0, 7); ctx.fill();
+      for (const b of [...dots.slice(i + 1), { x: mx, y: my }]) {
+        const d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 120) { ctx.globalAlpha = (1 - d / 120) * .3; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+      }
+    });
+    frame = requestAnimationFrame(draw);
+  }
+  hero.addEventListener("pointermove", e => { const r = hero.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; });
+  hero.addEventListener("pointerleave", () => mx = my = -999);
+  addEventListener("resize", size); size();
+  watch([hero], e => { on = e.isIntersecting; if (on && !frame) draw(); });
 })();
 </script>
 </body>
